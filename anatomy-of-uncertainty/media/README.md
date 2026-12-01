@@ -4,9 +4,9 @@
 
 [Portafolio / Portfolio](../../README.md) · [Índice / Contents](../README.md) · [Capítulo 01 ES](../es/01-anatomia-de-la-incertidumbre.md) · [Chapter 01 EN](../en/01-anatomy-of-uncertainty.md)
 
-Una historia visual de los instrumentos construidos durante la búsqueda. Pequeñas tomas de interfaces reales, no reconstrucciones ni demostraciones nuevas. Las fechas de las imágenes proceden de sus nombres de archivo, salvo donde se indica otra fuente; orientan la cronología, no certifican el momento de captura. La selección se revisó el **1 de diciembre de 2026**.
+Cada interfaz que aparece aquí nació de una necesidad. Al principio buscaba comprender las comunicaciones; después quise reunir distintas perspectivas de un mismo acontecimiento, conservar lo aprendido y encontrar una manera de conversar con mis propios instrumentos. Estas pequeñas tomas de interfaces reales acompañan ese recorrido. Las fechas de las imágenes proceden de sus nombres de archivo, salvo donde se indica otra fuente; orientan la cronología, no certifican el momento de captura. La selección se revisó el **1 de diciembre de 2026**.
 
-A visual history of the instruments built along the way. Small views of real interfaces, without reconstructed screens or new demonstrations. Image dates come from filenames unless another source is noted; they guide the chronology rather than certify capture time. Selection reviewed on **1 December 2026**.
+Every interface shown here grew out of a need. At first I wanted to understand communications; later I wanted to bring different perspectives of the same event together, preserve what I learned, and find a way to converse with my own instruments. These small views of real interfaces accompany that journey. Image dates come from filenames unless another source is noted; they guide the chronology rather than certify capture time. Selection reviewed on **1 December 2026**.
 
 > **Alcance / Scope.** Todas las tomas son históricas; las del 29 de noviembre son las más recientes con fecha identificable de esta selección, no una comprobación del sistema en vivo. No documentan OBS-01 ni validan hallazgos, causalidad o capacidades operativas completas. / All views are historical. The 29 November images are the most recent dated views in this selection, not a live system check. They do not document OBS-01 or validate findings, causality, or full operational capability.
 
@@ -14,41 +14,41 @@ A visual history of the instruments built along the way. Small views of real int
 
 [![Fragmento histórico de cabeceras HTTP / Historical HTTP-header fragment](images/01-response-headers.png)](images/01-response-headers.png)
 
-**ES · 12 nov 2026 — observación del tráfico.** Fragmento del panel de respuesta: cabeceras de transporte y caché visibles. El recorte excluye el cuerpo, los identificadores y el contexto de terceros. Ver cabeceras no demuestra un efecto en la aplicación ni la asociación con un acontecimiento interno.
+**ES · 12 nov 2026 — observación del tráfico.** Fragmento del panel de respuesta: cabeceras de transporte y caché visibles. El recorte excluye el cuerpo, los identificadores y el contexto de terceros. Las cabeceras fueron una de mis primeras ventanas hacia lo que intercambiaban los componentes. Pero conocer la respuesta no era lo mismo que comprender lo ocurrido.
 
-**EN · 12 Nov 2026 — traffic observation.** A response-pane fragment showing transport and cache headers. The crop excludes the body, identifiers, and third-party context. Seeing headers does not demonstrate an application effect or a link to an internal event.
+**EN · 12 Nov 2026 — traffic observation.** A response-pane fragment showing transport and cache headers. The crop excludes the body, identifiers, and third-party context. Headers were one of my first windows into what components exchanged. But knowing the response was not the same as understanding what happened.
 
 ## 02. Preparar la confianza / Preparing trust
 
 [![Configuración histórica de la CA pública de Burp / Historical Burp public-CA setup](images/02-trust-setup.png)](images/02-trust-setup.png)
 
-**ES · 13 nov 2026 — preparación del laboratorio.** La interfaz ofrece descargar un certificado público de Burp Suite para configurar el cliente. La imagen no contiene certificados, claves ni secretos, y no acredita que el cliente estuviera correctamente configurado.
+**ES · 13 nov 2026 — preparación del laboratorio.** La interfaz ofrece descargar un certificado público de Burp Suite para configurar el cliente. Antes de observar, necesitaba preparar el entorno. La configuración del laboratorio también forma parte del aprendizaje; esta toma muestra una etapa de preparación, no su resultado.
 
-**EN · 13 Nov 2026 — laboratory preparation.** The interface offers a Burp Suite public certificate download for client setup. The image contains no certificate material, keys, or secrets, and does not establish that client configuration succeeded.
+**EN · 13 Nov 2026 — laboratory preparation.** The interface offers a Burp Suite public certificate download for client setup. Before observing, I needed to prepare the environment. Laboratory setup is part of learning too; this view shows preparation, not its outcome.
 
 ## 03. Matrices y correlación / Matrices and correlation
 
 [![Mapa histórico de HuntAnxiety con etiquetas privadas ocultas / Historical HuntAnxiety map with private labels redacted](images/03-experimental-map.png)](images/03-experimental-map.png)
 
-**ES · 20 nov 2026 — mapa de exploración.** HuntAnxiety presenta grupos de celdas, identidades y clasificaciones en la vista de correlación. Las barras negras ocultan todos los nombres de pruebas; los recuentos, estados y conexiones visibles conservan sus píxeles originales. Una etiqueta «hipótesis», «reproducción» o «EFFECTIVE_PERMIT» es un estado mostrado por la herramienta, no la validación editorial de una vulnerabilidad. Las líneas del mapa no prueban causalidad. La tabla inferior de identidades y celdas queda fuera del recorte.
+**ES · 20 nov 2026 — mapa de exploración.** Una respuesta aislada dejaba demasiadas preguntas. Quería comparar lo que ocurría desde distintas identidades y conservar las diferencias. HuntAnxiety presenta grupos de celdas, identidades y clasificaciones en la vista de correlación. Las barras negras ocultan todos los nombres de pruebas; los recuentos, estados y conexiones visibles conservan sus píxeles originales. Los colores y las etiquetas permiten distinguir etapas y resultados del motor; no equivalen a una validación independiente ni las líneas establecen causalidad. La tabla inferior de identidades y celdas queda fuera del recorte.
 
-**EN · 20 Nov 2026 — exploration map.** HuntAnxiety presents cell groups, identities, and classifications in the correlation view. Black bars cover every test name; visible counts, states, and connections retain their original pixels. A “hypothesis”, “reproduction”, or “EFFECTIVE_PERMIT” label is a tool-displayed state, not editorial validation of a vulnerability. Map lines do not establish causality. The identity and cell table below is outside the crop.
+**EN · 20 Nov 2026 — exploration map.** An isolated response left too many questions. I wanted to compare what happened across identities and preserve the differences. HuntAnxiety presents cell groups, identities, and classifications in the correlation view. Black bars cover every test name; visible counts, states, and connections retain their original pixels. Colors and labels distinguish stages and engine results; they are not independent validation, and map lines do not establish causality. The identity and cell table below is outside the crop.
 
 ## 04. Conservar un recorrido / Preserving a record
 
 [![Fragmento del recorrido del motor con referencias privadas ocultas / Engine-journal fragment with private references redacted](images/04-evidence-journal.png)](images/04-evidence-journal.png)
 
-**ES · 22 nov 2026 — registro de acontecimientos.** Recorte de la segunda página de una exportación PDF de la interfaz; la fecha procede de los metadatos de creación del PDF. Se ven entradas «EVIDENCE» y la distinción entre acontecimientos estructurados e históricos sin estructura. Una columna opaca oculta las referencias privadas y parte del detalle de las filas. Este registro visual no demuestra por sí solo la integridad de los archivos subyacentes. Para un extracto público concreto y sus límites, consulta [OBS-01](../observations/OBS-01.md); corresponde a otra observación.
+**ES · 22 nov 2026 — registro de acontecimientos.** Recorte de la segunda página de una exportación PDF de la interfaz; la fecha procede de los metadatos de creación del PDF. Con el tiempo comprendí que no bastaba con llegar a una conclusión: también necesitaba conservar el camino que me había llevado hasta ella. Se ven entradas «EVIDENCE» y la distinción entre acontecimientos estructurados e históricos sin estructura. Una columna opaca oculta las referencias privadas y parte del detalle de las filas. Este registro visual no demuestra por sí solo la integridad de los archivos subyacentes. Para un extracto público concreto y sus límites, consulta [OBS-01](../observations/OBS-01.md); corresponde a otra observación.
 
-**EN · 22 Nov 2026 — event record.** A crop from page two of a PDF interface export, dated using the PDF creation metadata. “EVIDENCE” entries and the distinction between structured events and unstructured historical entries are visible. An opaque column hides private references and part of the row details. This visual record alone does not establish the integrity of underlying files. See [OBS-01](../observations/OBS-01.md) for a specific public excerpt and its limits; it concerns a separate observation.
+**EN · 22 Nov 2026 — event record.** A crop from page two of a PDF interface export, dated using the PDF creation metadata. Over time I understood that reaching a conclusion was not enough: I also needed to preserve the path that led me there. “EVIDENCE” entries and the distinction between structured events and unstructured historical entries are visible. An opaque column hides private references and part of the row details. This visual record alone does not establish the integrity of underlying files. See [OBS-01](../observations/OBS-01.md) for a specific public excerpt and its limits; it concerns a separate observation.
 
 ## 05. Canales de captura / Capture channels
 
 [![Panel histórico de conexión y captura / Historical connection and capture panel](images/05-capture-channels.png)](images/05-capture-channels.png)
 
-**ES · 29 nov 2026, 00:35 — interacción con el panel.** Controles independientes para Linux/mitmproxy y J7/Burp. En esta toma, Linux aparece detenido y J7 sin conexión. La presencia de botones no demuestra que las capturas estuvieran activas. La referencia a «PrimeOS» que aparece en la interfaz corresponde al entorno Android; **no es PrimeHook OS**.
+**ES · 29 nov 2026, 00:35 — interacción con el panel.** Mi intención era reunir instrumentos distintos en un mismo espacio de trabajo, sin perder el control sobre cada uno. Aquí aparecen los controles independientes para Linux/mitmproxy y J7/Burp. En esta toma, Linux aparece detenido y J7 sin conexión. La referencia a «PrimeOS» que aparece en la interfaz corresponde al entorno Android; **no es PrimeHook OS**.
 
-**EN · 29 Nov 2026, 00:35 — panel interaction.** Independent controls for Linux/mitmproxy and J7/Burp. Linux is stopped and J7 is disconnected in this view. Visible controls do not demonstrate active capture. The “PrimeOS” reference in the interface denotes the Android environment; **it is not PrimeHook OS**.
+**EN · 29 Nov 2026, 00:35 — panel interaction.** My intention was to bring different instruments into one workspace without losing control over each one. Here we see independent controls for Linux/mitmproxy and J7/Burp. Linux is stopped and J7 is disconnected in this view. The “PrimeOS” reference in the interface denotes the Android environment; **it is not PrimeHook OS**.
 
 ## 06. Una conversación dentro del panel / A conversation inside the panel
 
@@ -56,9 +56,9 @@ A visual history of the instruments built along the way. Small views of real int
   <a href="images/06-chat-before-connection.png"><img src="images/06-chat-before-connection.png" width="280" alt="29 November: chat sidebar showing Sin conectar / disconnected." /></a>
 </p>
 
-**ES · 29 nov 2026, 00:46 — antes de la conexión.** La barra lateral ya tiene un espacio para conversar, pero señala «Sin conectar». Diseñar un lugar para el diálogo precede a comprobar que el diálogo funciona.
+**ES · 29 nov 2026, 00:46 — antes de la conexión.** Surgió otra pregunta: ¿y si pudiera conversar con el entorno que había construido, en lugar de limitarme a recorrer sus controles? La barra lateral ya tiene un espacio para conversar, pero señala «Sin conectar». Diseñar un lugar para el diálogo precede a comprobar que el diálogo funciona.
 
-**EN · 29 Nov 2026, 00:46 — before connection.** The sidebar has a place for conversation, but displays “Sin conectar” (disconnected). Providing space for dialogue comes before verifying that dialogue works.
+**EN · 29 Nov 2026, 00:46 — before connection.** Another question emerged: what if I could converse with the environment I had built, rather than simply navigate its controls? The sidebar has a place for conversation, but displays “Sin conectar” (disconnected). Providing space for dialogue comes before verifying that dialogue works.
 
 <p>
   <a href="images/07-primehook-conversation.png"><img src="images/07-primehook-conversation.png" width="280" alt="Undated conversational panel fragment: PrimeHook introduces itself in Spanish." /></a>
@@ -70,9 +70,9 @@ A visual history of the instruments built along the way. Small views of real int
 
 ## 07. Del panel conversacional a PrimeHook OS / From conversation to PrimeHook OS
 
-**ES · Etapa documental posterior, 30 nov 2026.** PrimeHook OS explora un entorno independiente con inferencia local y continuidad del conocimiento, reutilizando el panel existente. Los registros locales revisados describen una respuesta «Soy PrimeHook.» con Gemma 4 E4B, sin red externa, obtenida mediante una ruta de recuperación de sesión. Ese ensayo no validó la ruta original de envío desde el panel, el uso de herramientas, la recuperación de memoria ni la calidad de interpretación. Las capturas anteriores son antecedentes visuales del panel, **no capturas verificadas de PrimeHook OS ni de ese ensayo local**. El conjunto entregado no permite atribuir visualmente una imagen a su entorno de ejecución; no se fabrica una para llenar ese vacío.
+**ES · Etapa documental posterior, 30 nov 2026.** No quería que un modelo volviera a realizar todo el trabajo de mis instrumentos. Quería explorar cómo podía interpretar sus observaciones, recuperar conocimiento y comunicarse conmigo, manteniendo mi dirección y autorización. PrimeHook OS explora un entorno independiente con inferencia local y continuidad del conocimiento, reutilizando el panel existente. Los registros locales revisados describen una respuesta «Soy PrimeHook.» con Gemma 4 E4B, sin red externa, obtenida mediante una ruta de recuperación de sesión. Ese ensayo no validó la ruta original de envío desde el panel, el uso de herramientas, la recuperación de memoria ni la calidad de interpretación. Las capturas anteriores son antecedentes visuales del panel, **no capturas verificadas de PrimeHook OS ni de ese ensayo local**. El conjunto entregado no permite atribuir visualmente una imagen a su entorno de ejecución; no se fabrica una para llenar ese vacío.
 
-**EN · Later documentary stage, 30 Nov 2026.** PrimeHook OS explores an independent environment with local inference and knowledge continuity, reusing the existing panel. Reviewed local records describe a “Soy PrimeHook.” reply using Gemma 4 E4B without external networking, obtained through a session-recovery path. That trial did not validate the original panel submission path, tool use, memory retrieval, or interpretation quality. The preceding images are visual background to the panel, **not verified screenshots of PrimeHook OS or that local trial**. The supplied set does not support visually attributing an image to that runtime; no replacement image has been fabricated.
+**EN · Later documentary stage, 30 Nov 2026.** I did not want a model to repeat all the work of my instruments. I wanted to explore how it could interpret their observations, retrieve knowledge, and communicate with me while preserving my direction and authorization. PrimeHook OS explores an independent environment with local inference and knowledge continuity, reusing the existing panel. Reviewed local records describe a “Soy PrimeHook.” reply using Gemma 4 E4B without external networking, obtained through a session-recovery path. That trial did not validate the original panel submission path, tool use, memory retrieval, or interpretation quality. The preceding images are visual background to the panel, **not verified screenshots of PrimeHook OS or that local trial**. The supplied set does not support visually attributing an image to that runtime; no replacement image has been fabricated.
 
 [Contexto del proyecto / Project context](../../README.md#primehook-os)
 
