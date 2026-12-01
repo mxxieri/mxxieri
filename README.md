@@ -4,19 +4,52 @@
 
 # Mxxieri
 
-**Independent Offensive Security Researcher & Self-taught Developer**  
+**Independent Offensive Security Researcher & Self-taught, AI-assisted Developer**  
 Ecuador · Independent research · Self-taught development
 
 > **More curiosity than resources.**  
 > **More questions than certainties.**
 
+## Anatomía de la incertidumbre · Anatomy of Uncertainty
+
+**¿Alguna vez te has puesto a pensar si lo que una persona te dice es realmente cierto?**
+
+Especialmente cuando antes ocurrieron distintos acontecimientos que te llevaron a construir tus propias respuestas, relacionar detalles e imaginar escenarios. A veces solo esperas una respuesta que confirme o contradiga tus conclusiones. Pero, cuando se trata de personas, conocer completamente la verdad no siempre es posible.
+
+Hay que convivir con esa incertidumbre. A mí siempre me ha resultado algo caótica.
+
+En las aplicaciones y el software ocurre algo parecido. Con una diferencia: esta vez no quería quedarme con la duda.
+
+PrimeHook y HuntAnxiety nacieron de ese deseo de encontrar respuestas: comprender si lo que un componente afirma coincide con lo que hace, quiénes participan en sus decisiones y qué sucede cuando el origen de un comportamiento está en otro lugar, fuera de nuestra vista.
+
+<details>
+<summary>Read this introduction in English</summary>
+
+**Have you ever wondered whether what someone tells you is really true?**
+
+Especially when earlier events have led you to construct your own answers, connect details, and imagine different scenarios. Sometimes all you want is an answer that confirms or contradicts your conclusions. But when people are involved, knowing the whole truth is not always possible.
+
+You have to live with that uncertainty. I have always found it somewhat chaotic.
+
+Something similar happens in applications and software. With one difference: this time, I did not want to be left wondering.
+
+PrimeHook and HuntAnxiety grew out of that desire to find answers: to understand whether what a component claims matches what it does, who participates in its decisions, and what happens when the origin of a behavior lies somewhere else, outside our view.
+
+</details>
+
+*A bilingual documentary series about learning to see inside software, questioning conclusions, learning through mistakes, and building with limited resources. The first chapter has been prepared and is pending publication.*
+
+---
+
+## About me
+
 I did not take a conventional path into cybersecurity. I started by trying to solve everyday problems with the resources I had available. When existing tools did not meet my needs, I began building my own.
 
 I learn by doing: observing, experimenting, making mistakes, and questioning my own conclusions. I am interested not only in how a system works, but also in what happens beyond what is immediately visible.
 
-This space documents my journey, my projects, and what I still have to learn.
+This space documents my journey, my projects, and what I still have to learn. I want to share not only what worked, but also the mistakes, constraints, and decisions that shaped my work, so that others with limited computing resources can find a starting point of their own.
 
-[Research](#research-and-responsible-disclosure) · [Projects](#projects) · [Methodology](#the-delator-theory) · [Technologies](#technologies-and-experimentation) · [Education](#education)
+[Research](#research-and-responsible-disclosure) · [Projects](#projects) · [Methodology](#the-delator-theory) · [Technologies](#technologies-and-experimentation) · [Education](#education) · [AI-assisted development](#ai-assisted-development) · [Contact](#lets-connect)
 
 ## Research and responsible disclosure
 
@@ -50,6 +83,16 @@ My current priority is not to expand its feature set, but to improve the stabili
 It studies relationships between components, identities, events, decisions, and states. It combines perception, correlation, experience, and experimental validation to formulate and test hypotheses.
 
 *Its internal mechanisms remain private.*
+
+### PrimeHook OS
+
+**Experimental operating environment for a specialized local AI agent.**
+
+I am developing a Debian-based environment that brings PrimeHook, its existing instruments, and its documented knowledge together with a local language model. Rather than asking the model to reproduce the work of existing components, I am exploring how it can interpret information, communicate, and coordinate within a human-directed workflow.
+
+Initial offline experiments on an Intel Core i3-2100 (2011), with 12 GB of RAM, a mechanical hard drive, and no dedicated GPU, have demonstrated conversation through the experimental PrimeHook panel using Gemma 4 E4B. Further work focuses on inference efficiency, context management, memory retrieval, and the quality of interpretation. Full operational capability and dedicated-hardware stability remain under evaluation.
+
+*Experimental prototype. Not a production-ready distribution.*
 
 ### Maxieri Rifas v3
 
@@ -98,6 +141,12 @@ Technologies I have worked with or experimented with through my projects and lab
 - **Other areas of exploration:** electronics, robotics, mechatronics, wireless communications, and reverse engineering.
 - **Version control and collaboration:** Git and GitHub.
 
+## AI-assisted development
+
+My learning and development process is openly AI-assisted. ChatGPT has been my principal learning mentor: it helped me understand unfamiliar concepts, formulate questions, structure ideas, and develop habits of documentation, backup, and verification. Codex and Claude have contributed to software implementation, integration, technical analysis, and validation.
+
+I direct the projects, define their objectives and constraints, and take responsibility for decisions and conclusions. I do not claim to have written every line of code independently. AI-generated results are subject to review and verification, and uncertainty is recorded rather than concealed.
+
 ## Education
 
 **Technical qualification — Computer Applications (Técnico de Servicios — Aplicaciones Informáticas)**  
@@ -107,7 +156,7 @@ I continue to teach myself by building projects, reading documentation, and putt
 
 ## Let's connect
 
-I am looking for my first professional opportunity in technology and cybersecurity. I want to meet other researchers and developers, share experiences, collaborate, and learn from different ways of working.
+I am looking for my first professional opportunity in technology and cybersecurity. I am also open to research collaborations, mentorship, and programs that support independent developers and researchers. I want to share experiences, learn from different ways of working, and continue developing my projects responsibly.
 
 You can find me on GitHub as **[mxxieri](https://github.com/mxxieri)**.
 
