@@ -85,6 +85,12 @@ My current priority is not to expand its feature set, but to improve the stabili
 *ES · Panel de captura, 29 nov 2026: canales detenidos o desconectados en esta toma histórica.*  
 *EN · Capture panel, 29 Nov 2026: channels are stopped or disconnected in this historical view.*
 
+#### Anatomía interactiva de una investigación · Interactive Anatomy of an Investigation
+
+Explore the experimental scenario, identities, observation instruments, correlation, HuntAnxiety and evidence in a single expandable map.
+
+[Mapa interactivo · Interactive map](https://mxxieri.github.io/mxxieri/) — GitHub Pages deployment pending activation. [HTML source](docs/index.html).
+
 *Private source code. Project undergoing consolidation.*
 
 ### HuntAnxiety
