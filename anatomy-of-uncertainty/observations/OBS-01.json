@@ -1,0 +1,52 @@
+{
+  "schema": "editorial-extract/1",
+  "observation_id": "OBS-01",
+  "notice": "Selected real fields. Omitted fields are not empty fields. Public aliases are editorial, not original identifiers. This derivative is not the original sealed artifact.",
+  "context": {
+    "product": "Booking and Rental Manager",
+    "version": "2.8.6",
+    "environment": "local authorized laboratory",
+    "scope": "benign rejected control; no vulnerability claim"
+  },
+  "external": {
+    "http": 200,
+    "response": {
+      "success": false
+    }
+  },
+  "matrix_recorded": {
+    "verdict": "deny",
+    "state_changed": {},
+    "db_writes": []
+  },
+  "internal_selected": [
+    {
+      "request_alias": "request-A",
+      "sequence": 1,
+      "event": "request_start",
+      "data": {
+        "phase": "bootstrap"
+      }
+    },
+    {
+      "request_alias": "request-A",
+      "sequence": 2,
+      "event": "capability_check",
+      "data": {
+        "phase": "bootstrap",
+        "asked": "edit_others_shop_orders",
+        "granted": false,
+        "caller": {
+          "name": "current_user_can",
+          "origin": "plugin",
+          "plugin": "woocommerce"
+        }
+      }
+    }
+  ],
+  "limits": [
+    "One capability check does not establish the authorization path of the requested operation.",
+    "No writes recorded is limited to the observation coverage.",
+    "A shared request identifier establishes recorded context, not causality."
+  ]
+}

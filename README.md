@@ -37,7 +37,11 @@ PrimeHook and HuntAnxiety grew out of that desire to find answers: to understand
 
 </details>
 
-*A bilingual documentary series about learning to see inside software, questioning conclusions, learning through mistakes, and building with limited resources. The first chapter has been prepared and is pending publication.*
+*A bilingual documentary series about learning to see inside software, questioning conclusions, learning through mistakes, and building with limited resources.*
+
+**[Leer el capítulo 01 · Español](anatomy-of-uncertainty/es/01-anatomia-de-la-incertidumbre.md)** · **[Read chapter 01 · English](anatomy-of-uncertainty/en/01-anatomy-of-uncertainty.md)**
+
+[Índice · Contents](anatomy-of-uncertainty/README.md) · [Observaciones · Observations](anatomy-of-uncertainty/observations/OBS-01.md) · [Diagrama · Diagram](anatomy-of-uncertainty/diagrams/perspectivas.md)
 
 ---
 
@@ -49,7 +53,7 @@ I learn by doing: observing, experimenting, making mistakes, and questioning my 
 
 This space documents my journey, my projects, and what I still have to learn. I want to share not only what worked, but also the mistakes, constraints, and decisions that shaped my work, so that others with limited computing resources can find a starting point of their own.
 
-[Research](#research-and-responsible-disclosure) · [Projects](#projects) · [Methodology](#the-delator-theory) · [Technologies](#technologies-and-experimentation) · [Education](#education) · [AI-assisted development](#ai-assisted-development) · [Contact](#lets-connect)
+[Documentary](anatomy-of-uncertainty/README.md) · [Research](#research-and-responsible-disclosure) · [Projects](#projects) · [Methodology](#the-delator-theory) · [Technologies](#technologies-and-experimentation) · [Education](#education) · [AI-assisted development](#ai-assisted-development) · [Contact](#lets-connect)
 
 ## Research and responsible disclosure
 
