@@ -1,0 +1,3 @@
+Wrote 332656 bytes at 0x00010000 in 33.3 seconds (80.0 kbit/s).
+Verifying written data...
+Hash of data verified.

@@ -140,9 +140,16 @@ It was deployed to production and used commercially on a small scale. Its guidin
 
 Experimental infrastructure for networking, routing, traffic interception, and communications observability in environments I own or am authorized to test.
 
-### ESP32 FIDO2
+<a id="esp32-fido2"></a>
+
+### PrimeKey — Experimental Hardware Authenticator
 
 Experimental hardware-based authentication and cryptography project. In development; not a certified device.
+
+**Más allá de una contraseña / Beyond a Password.** From an ESP32 signing experiment to persistent identity, an experimental CTAP subset, and a Linux UHID bridge. Hardware discovery is documented; complete registration and authentication are validated in simulation. A full browser-to-hardware ceremony remains unverified in the reviewed records.
+
+**[Leer la historia · Español](projects/primekey/es/mas-alla-de-una-contrasena.md)** · **[Read the story · English](projects/primekey/en/beyond-a-password.md)**  
+[Arquitectura y evidencia · Architecture and evidence](projects/primekey/README.md)
 
 ### Mientras el mundo dormía (While the World Slept)
 
