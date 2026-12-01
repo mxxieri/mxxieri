@@ -3,7 +3,24 @@
 :root{color-scheme:dark;--bg:#0d1117;--panel:#161e28;--line:#43556a;--text:#e6edf3;--muted:#a8b7c8;--accent:#b9df92}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:24px}a{color:var(--accent)}header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}h1{font-size:clamp(28px,5vw,48px);line-height:1.1;margin:30px 0 12px}h2{font-size:20px}p{max-width:76ch}.muted{color:var(--muted)}button{font:inherit;color:var(--text);background:#202d3b;border:1px solid #53677c;border-radius:8px;padding:8px 13px;cursor:pointer}button:hover,button:focus-visible{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:2px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 10px}.viewport{height:68vh;min-height:420px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:#101720;overscroll-behavior:contain}.stage{position:relative;margin:auto}.canvas{position:absolute;left:0;top:0;transform-origin:top left}.edges{position:absolute;inset:0;pointer-events:none}.node{position:absolute;width:188px;min-height:72px;padding:8px 10px;text-align:center;font-size:14px;line-height:1.25;background:#1b2c3a;border:1px solid #7295af;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px}.node.root{background:#293d29;border-color:#b9df92}.node.selected{border:2px solid var(--accent)}.node small{font-size:12px;color:var(--accent)}.detail{margin:12px 0 24px;padding:16px 20px;border-left:3px solid var(--accent);background:var(--panel);min-height:110px}.detail h2{margin:0 0 6px}.detail p{margin:0}.links{display:flex;gap:16px;flex-wrap:wrap}.legend{font-size:13px;color:var(--muted)}footer{border-top:1px solid var(--line);padding-top:16px;margin-top:28px}@media(max-width:600px){main{padding:15px}.viewport{height:65vh}.toolbar button{font-size:13px}}
 
 .workspace{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:12px;align-items:stretch}.workspace .detail{margin:0;border-radius:10px;border:1px solid #43556a;border-top:3px solid var(--accent);padding:18px;min-width:0}.workspace .detail h2{font-size:18px}.workspace .detail p{font-size:14px;line-height:1.65}.viewport{height:68vh;min-height:420px;background-color:#101720;background-image:radial-gradient(#344252 0.7px,transparent 0.7px);background-size:20px 20px;cursor:grab}.viewport.dragging{cursor:grabbing;user-select:none}.node{font-size:15px;font-weight:600;box-shadow:0 4px 12px #0003;transition:background .18s,border-color .18s,box-shadow .18s}.node small{font-weight:400}.node[data-group="lab"]{background:#35271e;border-color:#dca46e}.node[data-group="obs"]{background:#202d45;border-color:#86b6ed}.node[data-group="internal"]{background:#30243e;border-color:#bc9ee6}.node[data-group="corr"]{background:#1d343b;border-color:#77c9d1}.node[data-group="hunt"]{background:#38331e;border-color:#d8c278}.node[data-group="out"]{background:#20392e;border-color:#91cf9f}.node.selected{box-shadow:0 0 0 3px #e6edf3,0 0 25px #b9df9240;z-index:2}.node.related{box-shadow:0 0 0 2px #c4d98c80}.tour{background:#182530;border:1px solid #4c6273;border-radius:10px;padding:14px;margin-bottom:12px}.tour[hidden]{display:none}.tour h2{margin:0 0 5px}.tour p{margin:6px 0 12px}.tour-buttons{display:flex;gap:8px;flex-wrap:wrap}.primary{background:#30472c;border-color:#b9df92}.key{display:flex;gap:9px 18px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:10px 0}.key span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--dot)}.explorer:fullscreen{background:var(--bg);padding:20px;overflow:auto}.explorer:fullscreen .viewport{height:calc(100vh - 240px);min-height:260px}.detail .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:12px}.detail .relatedlist{display:flex;flex-direction:column;gap:7px;margin-top:12px}.relatedlist button{text-align:left;font-size:13px}.relatedlist button:hover{background:#304050}@media(max-width:900px){.workspace{grid-template-columns:1fr}.workspace .detail{min-height:120px}.viewport{height:60vh}.explorer:fullscreen .viewport{height:50vh}}
-</style></head><body><main><header><a href="https://github.com/mxxieri">← Mxxieri · GitHub</a><button id="lang" type="button">English</button></header><h1 id="title">PrimeHook — Anatomía interactiva de una investigación</h1><p id="intro">Un solo mapa para explorar cómo se constituye un escenario experimental, qué observa cada instrumento y cómo se contrastan las observaciones. Abre o cierra los componentes sin abandonar el mapa.</p><section class="explorer" id="explorer"><div class="toolbar"><button class="primary" id="tourStart">Comprender una investigación</button><button id="expand">Expandir todo</button><button id="collapse">Contraer</button><button id="fit">Ajustar</button><button id="minus" aria-label="Reducir">−</button><button id="plus" aria-label="Ampliar">+</button><button id="reset">100%</button><button id="full">Pantalla completa</button></div><section class="tour" id="tour" hidden><h2 id="tourTitle"></h2><p id="tourText"></p><div class="tour-buttons"><button id="prev">Anterior</button><button class="primary" id="next">Siguiente</button><button id="exitTour">Salir del recorrido</button></div></section><div class="key" id="key"></div><p class="legend" id="legend">Línea continua: jerarquía de responsabilidades. Línea discontinua: relación conceptual entre ramas. No es una traza de ejecución. Arrastra el fondo para desplazarte; Ctrl + rueda para zoom.</p><div class="workspace"><div class="viewport" id="viewport" tabindex="0" aria-label="Mapa interactivo"><div class="stage" id="stage"><div class="canvas" id="canvas"></div></div></div><section class="detail" aria-live="polite"><div class="eyebrow" id="detailLabel">Componente seleccionado</div><h2 id="detailTitle"></h2><p id="detailText"></p><div class="relatedlist" id="related"></div></section></div></section><p class="muted" id="limits">Mapa conceptual basado en la documentación pública y el contexto histórico aportado por el autor. No presupone cobertura completa, integración activa de todos los instrumentos ni causalidad. No expone código privado. PrimeHook OS es una evolución experimental aparte.</p><noscript>Esta página requiere JavaScript para desplegar el mapa. / JavaScript is required to expand the map.</noscript><footer><h2 id="more">Más proyectos y documentación</h2><nav class="links"><a href="https://github.com/mxxieri/mxxieri/tree/main/anatomy-of-uncertainty">Anatomía de la incertidumbre</a><a href="https://github.com/mxxieri/mxxieri/tree/main/projects/maxieri-rifas-v3">Maxieri Rifas v3</a><a href="https://github.com/mxxieri/mxxieri/tree/main/projects/primekey">PrimeKey</a><a href="https://github.com/mxxieri/mxxieri/tree/main/projects/routerlab">RouterLaB</a><a href="https://github.com/mxxieri/mxxieri#primehook-os">PrimeHook OS</a></nav><p>More curiosity than resources. More questions than certainties.</p></footer></main><script>
+
+/* Educational details extend the existing sidebar; the map and controls are unchanged. */
+.workspace .detail{max-height:max(420px,68vh);overflow-y:auto;scrollbar-gutter:stable}
+.learning{--learning-accent:var(--accent);margin-top:12px}
+.learning-card{padding:10px 0 12px;border-top:1px solid #43556a80}
+.learning-card h3{font-size:.875rem;line-height:1.4;margin:0 0 6px;color:#c6d4e2}
+.workspace .detail .learning-card p{font-size:1rem;line-height:1.5;margin:0;overflow-wrap:anywhere}
+.learning-card.example{border-left:3px solid var(--learning-accent);padding-left:10px}
+.workspace .detail .learning-card .lesson-badge{font-size:.8125rem;line-height:1.4;color:var(--learning-accent);margin:0 0 7px}
+.learning-card.limit p{color:#b6c6d7}
+.learning-table{width:100%;border-collapse:collapse;margin-top:10px;table-layout:fixed}
+.learning-table caption{font-size:.8125rem;color:var(--muted);text-align:left;padding-bottom:5px}
+.learning-table th,.learning-table td{font-size:.875rem;line-height:1.4;text-align:left;padding:7px 5px;border:1px solid #43556a;overflow-wrap:anywhere}
+.learning-table th{background:#202d3b;font-weight:600}
+.workspace .detail .learning-card .lesson-source{font-size:.8125rem;margin-top:9px}
+.learning [hidden]{display:none}
+@media(max-width:900px){.workspace .detail{max-height:70vh;min-height:260px}}
+</style></head><body><main><header><a href="https://github.com/mxxieri">← Mxxieri · GitHub</a><button id="lang" type="button">English</button></header><h1 id="title">PrimeHook — Anatomía interactiva de una investigación</h1><p id="intro">Un solo mapa para explorar cómo se constituye un escenario experimental, qué observa cada instrumento y cómo se contrastan las observaciones. Abre o cierra los componentes sin abandonar el mapa.</p><section class="explorer" id="explorer"><div class="toolbar"><button class="primary" id="tourStart">Comprender una investigación</button><button id="expand">Expandir todo</button><button id="collapse">Contraer</button><button id="fit">Ajustar</button><button id="minus" aria-label="Reducir">−</button><button id="plus" aria-label="Ampliar">+</button><button id="reset">100%</button><button id="full">Pantalla completa</button></div><section class="tour" id="tour" hidden><h2 id="tourTitle"></h2><p id="tourText"></p><div class="tour-buttons"><button id="prev">Anterior</button><button class="primary" id="next">Siguiente</button><button id="exitTour">Salir del recorrido</button></div></section><div class="key" id="key"></div><p class="legend" id="legend">Línea continua: jerarquía de responsabilidades. Línea discontinua: relación conceptual entre ramas. No es una traza de ejecución. Arrastra el fondo para desplazarte; Ctrl + rueda para zoom.</p><div class="workspace"><div class="viewport" id="viewport" tabindex="0" aria-label="Mapa interactivo"><div class="stage" id="stage"><div class="canvas" id="canvas"></div></div></div><section class="detail" aria-live="polite"><div class="eyebrow" id="detailLabel">Componente seleccionado</div><h2 id="detailTitle"></h2><p id="detailText"></p><div id="detailLearning" class="learning"></div><div class="relatedlist" id="related"></div></section></div></section><p class="muted" id="limits">Mapa conceptual basado en la documentación pública y el contexto histórico aportado por el autor. No presupone cobertura completa, integración activa de todos los instrumentos ni causalidad. No expone código privado. PrimeHook OS es una evolución experimental aparte.</p><noscript>Esta página requiere JavaScript para desplegar el mapa. / JavaScript is required to expand the map.</noscript><footer><h2 id="more">Más proyectos y documentación</h2><nav class="links"><a href="https://github.com/mxxieri/mxxieri/tree/main/anatomy-of-uncertainty">Anatomía de la incertidumbre</a><a href="https://github.com/mxxieri/mxxieri/tree/main/projects/maxieri-rifas-v3">Maxieri Rifas v3</a><a href="https://github.com/mxxieri/mxxieri/tree/main/projects/primekey">PrimeKey</a><a href="https://github.com/mxxieri/mxxieri/tree/main/projects/routerlab">RouterLaB</a><a href="https://github.com/mxxieri/mxxieri#primehook-os">PrimeHook OS</a></nav><p>More curiosity than resources. More questions than certainties.</p></footer></main><script>
 "use strict";
 const N=[["research",null,"Investigador","Researcher","Define la pregunta, el alcance y autoriza las operaciones que lo requieren.","Defines the question, scope and authorizes operations that require approval."],["panel","research","Panel único de PrimeHook","PrimeHook single panel","Interfaz de trabajo: captura, correlación, evidencia y control humano.","Working interface: capture, correlation, evidence and human control."],["lab","panel","Escenario experimental","Experimental scenario","Aplicación real en un entorno local controlado. No se inventan sus respuestas.","Real application in a controlled local environment. Its responses are not fabricated."],["app","lab","Aplicación y componentes","Application and components","La aplicación, sus extensiones y funciones constituyen el sistema observado.","The application, extensions and functions form the observed system."],["roles","lab","Entidades e identidades","Entities and identities","Identidades independientes, permisos y relaciones de propiedad según el laboratorio.","Independent identities, permissions and ownership relations according to the lab."],["anon","roles","Anónimo","Anonymous","Control sin sesión autenticada.","Unauthenticated control."],["users","roles","Usuarios A / B","Users A / B","Permiten distinguir identidad y propiedad, incluso con un mismo rol.","Distinguish identity and ownership even within the same role."],["wp","roles","Roles del escenario","Scenario roles","Ejemplo WordPress: subscriber, contributor, author, editor y administrator. Otros roles dependen de la aplicación.","WordPress example: subscriber, contributor, author, editor and administrator. Other roles depend on the application."],["state","lab","Datos y estados","Data and states","Configuraciones, sesiones y registros iniciales y resultantes; se contrastan cuando hay evidencia disponible.","Configuration, sessions and initial/resulting records; compared when evidence is available."],["obs","panel","Observación multiperspectiva","Multi-perspective observation","Instrumentos complementarios, según plataforma, productor y cobertura. No se presupone captura simultánea.","Complementary instruments, depending on platform, producer and coverage. Simultaneous capture is not assumed."],["http","obs","Red · HTTP / HTTPS","Network · HTTP / HTTPS","Burp o mitmproxy observan comunicaciones. RouterLaB aporta un contexto externo de laboratorio; la confianza TLS limita la visibilidad.","Burp or mitmproxy observe communications. RouterLaB provides an external laboratory context; TLS trust limits visibility."],["java","obs","Instrumentación Java","Java instrumentation","Registra acontecimientos observables en puntos instrumentados del runtime cuando están disponibles.","Records observable events at instrumented runtime points when available."],["native","obs","Sonda nativa","Native probe","Perspectiva del proceso y sus representaciones nativas, complementaria a HTTP. Su cobertura depende de la plataforma y del instrumento activo.","Perspective on the process and native representations, complementary to HTTP. Coverage depends on platform and active instrument."],["modules","native","Procesos y módulos","Processes and modules","Contexto de ejecución y módulos observables; no equivale a observar todo el proceso.","Execution context and observable modules; not equivalent to observing the entire process."],["symbols","native","Símbolos y puntos observables","Symbols and observation points","Referencias internas para interpretar observaciones específicas. Se omiten mecanismos privados.","Internal references for interpreting specific observations. Private mechanisms are omitted."],["server","obs","Eventos del servidor","Server events","Acontecimientos registrados por productores disponibles: decisiones, interacciones y efectos observables.","Events recorded by available producers: decisions, interactions and observable effects."],["persist","obs","Estado persistente","Persistent state","Comparación de estados cuando existen registros antes y después. Una respuesta HTTP no demuestra por sí sola un cambio.","State comparison when before/after records exist. An HTTP response alone does not establish a change."],["corr","panel","Correlación","Correlation","Relaciona observaciones compatibles por procedencia, contexto e identificadores disponibles. Coincidencia temporal no demuestra causalidad.","Relates compatible observations by provenance, context and available identifiers. Temporal coincidence does not establish causality."],["coverage","corr","Procedencia y cobertura","Provenance and coverage","Conserva qué instrumento observó qué, y qué quedó fuera de su alcance.","Preserves what each instrument observed and what remained outside its scope."],["uncertainty","corr","Relaciones e incertidumbre","Relationships and uncertainty","Distingue relaciones respaldadas, contradicciones y datos insuficientes.","Distinguishes supported relationships, contradictions and insufficient data."],["hunt","panel","HuntAnxiety","HuntAnxiety","Motor experimental: organiza hipótesis, matrices, controles y decisiones bajo políticas y autorización humana.","Experimental engine: organizes hypotheses, matrices, controls and decisions under policies and human authorization."],["hyp","hunt","Hipótesis y matriz","Hypothesis and matrix","Organiza casos por identidades, operaciones y estados del escenario; una celda no equivale a un hallazgo.","Organizes cases by identities, operations and scenario states; a cell is not a finding."],["approval","hunt","Alcance y aprobación previa","Scope and prior approval","Las operaciones sujetas a aprobación esperan autorización humana antes de ejecutarse.","Operations subject to approval wait for human authorization before execution."],["control","hunt","Control y reproducción","Control and reproduction","Contrasta observaciones y efectos con controles; conserva resultados negativos o contradictorios.","Compares observations and effects with controls; preserves negative or contradictory results."],["decision","hunt","Decisión experimental","Experimental decision","Resultado respaldado, refutado o inconcluso según la evidencia. No garantiza una vulnerabilidad.","Supported, refuted or inconclusive outcome according to evidence. Does not guarantee a vulnerability."],["out","panel","Evidencia y conocimiento","Evidence and knowledge","Conservación de resultados y aprendizaje reutilizable.","Preservation of outcomes and reusable learning."],["sealed","out","Celdas y evidencia sellada","Cells and sealed evidence","Integridad y procedencia de registros. Un hash no certifica que una conclusión sea verdadera.","Record integrity and provenance. A hash does not certify that a conclusion is true."],["memory","out","Memoria de experiencias","Experience memory","Conserva resultados y relaciones para contextualizar investigaciones posteriores, sin convertir hipótesis en hechos.","Preserves outcomes and relationships to contextualize later investigations without turning hypotheses into facts."],["report","out","Documentación e informe","Documentation and report","Comunica resultados, límites y evidencia revisada; la decisión final corresponde al investigador.","Communicates outcomes, limitations and reviewed evidence; the researcher retains final responsibility."]];
 N.push(["interaction","lab","Interacción controlada","Controlled interaction","Una acción de una identidad sobre la aplicación produce observaciones disponibles. Este mapa no ejecuta ninguna acción.","An identity's action on the application produces available observations. This map executes no action."]);
@@ -34,7 +51,577 @@ function go(i){if(i<0||i>=steps.length){step=-1;tourView();return;}step=i;const 
 $("tourStart").onclick=()=>go(0);$("prev").onclick=()=>go(step-1);$("next").onclick=()=>go(step+1);$("exitTour").onclick=()=>{step=-1;tourView();};
 
 const svgNS="http://www.w3.org/2000/svg";
-function detail(){const n=by.get(selected);$("detailTitle").textContent=n[2+lang];$("detailText").textContent=n[4+lang];const box=$("related");box.replaceChildren();const ids=neighbors(selected);if(ids.length){const label=document.createElement("p");label.textContent=lang?"Related components":"Componentes relacionados";box.append(label);for(const id of ids){const b=document.createElement("button");b.type="button";b.textContent=by.get(id)[2+lang]+" →";b.onclick=()=>reveal(id);box.append(b);}}}
+const LESSONS = {
+  "research": {
+    "es": {
+      "what": "La persona que formula preguntas y revisa la evidencia.",
+      "purpose": "Definir qué investigar, dentro de qué alcance y con qué autorización.",
+      "example": "Antes de estudiar un pedido ajeno, decide si el laboratorio y esa operación están autorizados.",
+      "contribution": "La pregunta, los criterios de comparación y la decisión final.",
+      "limit": "La aprobación humana no convierte una hipótesis en un hecho."
+    },
+    "en": {
+      "what": "The person who asks questions and reviews evidence.",
+      "purpose": "Define the investigation, its scope, and the required authorization.",
+      "example": "Before studying another user’s order, establish whether the laboratory and operation are authorized.",
+      "contribution": "The question, comparison criteria, and final decision.",
+      "limit": "Human approval does not turn a hypothesis into a fact."
+    },
+    "kind": "conceptual"
+  },
+  "panel": {
+    "es": {
+      "what": "La interfaz de trabajo que reúne los componentes de PrimeHook.",
+      "purpose": "Presentar observaciones y coordinar operaciones sin cambiar de mapa de trabajo.",
+      "example": "El investigador consulta una celda y sus efectos; una operación nueva pasa por su política de autorización.",
+      "contribution": "Un lugar común para captura, correlación, evidencia y supervisión.",
+      "limit": "Ver un botón o un sensor en la interfaz no demuestra que esté activo."
+    },
+    "en": {
+      "what": "The working interface that brings PrimeHook components together.",
+      "purpose": "Present observations and coordinate operations within one workspace.",
+      "example": "A researcher inspects a cell and its effects; a new operation follows its authorization policy.",
+      "contribution": "A shared place for capture, correlation, evidence, and supervision.",
+      "limit": "A visible button or sensor does not establish that it is active."
+    },
+    "kind": "conceptual"
+  },
+  "lab": {
+    "es": {
+      "what": "Una aplicación real preparada en un entorno local controlado.",
+      "purpose": "Comparar comportamientos con identidades y datos de prueba conocidos.",
+      "example": "Una tienda local ejecuta su software real con pedidos ficticios; los pagos no tienen que ser reales.",
+      "contribution": "Un punto de partida conocido para interpretar lo que cambia.",
+      "limit": "El comportamiento local no garantiza el mismo resultado en otra versión o configuración."
+    },
+    "en": {
+      "what": "A real application prepared in a controlled local environment.",
+      "purpose": "Compare behavior using known test identities and data.",
+      "example": "A local store runs real software with fictitious orders; payments need not be real.",
+      "contribution": "A known starting point for interpreting changes.",
+      "limit": "Local behavior does not guarantee the same outcome in another version or configuration."
+    },
+    "kind": "conceptual"
+  },
+  "app": {
+    "es": {
+      "what": "El software observado y las piezas que participan en su funcionamiento.",
+      "purpose": "Identificar qué componente atiende una operación y cuál registra sus efectos.",
+      "example": "En una tienda, un plugin añade funciones sobre WordPress y WooCommerce; una comprobación puede pertenecer a otra pieza.",
+      "contribution": "El contexto funcional y la versión del sistema bajo estudio.",
+      "limit": "No toda decisión observada pertenece al plugin que se está investigando."
+    },
+    "en": {
+      "what": "The observed software and the components involved in its behavior.",
+      "purpose": "Identify which component handles an operation and which records its effects.",
+      "example": "In a store, a plugin extends WordPress and WooCommerce; a check may belong to another component.",
+      "contribution": "Functional context and the version under investigation.",
+      "limit": "Not every observed decision belongs to the plugin being studied."
+    },
+    "kind": "conceptual"
+  },
+  "roles": {
+    "es": {
+      "what": "Una entidad es algo del escenario; una identidad es quien actúa sobre ello.",
+      "purpose": "Separar el objeto observado de la persona o sesión que realiza la operación.",
+      "example": "Un pedido es una entidad. El cliente A es su propietario; el cliente B es otra identidad.",
+      "contribution": "Las relaciones entre actores, objetos y propiedad.",
+      "limit": "Compartir un rol no implica compartir la propiedad de un objeto."
+    },
+    "en": {
+      "what": "An entity is something in the scenario; an identity is the actor interacting with it.",
+      "purpose": "Separate the observed object from the person or session performing an operation.",
+      "example": "An order is an entity. Customer A owns it; customer B is a different identity.",
+      "contribution": "Relationships between actors, objects, and ownership.",
+      "limit": "Sharing a role does not mean sharing ownership of an object."
+    },
+    "kind": "conceptual"
+  },
+  "anon": {
+    "es": {
+      "what": "Una interacción sin una sesión autenticada.",
+      "purpose": "Comparar qué sucede cuando no se aporta una identidad de usuario registrada.",
+      "example": "OBS-01 documenta un control anónimo con HTTP 200 y success: false, sin cambios ni escrituras registrados.",
+      "contribution": "Una referencia para distinguir transporte, rechazo y efecto observado.",
+      "limit": "Ese control no prueba ausencia absoluta de efectos ni una vulnerabilidad."
+    },
+    "en": {
+      "what": "An interaction without an authenticated session.",
+      "purpose": "Compare what happens when no enrolled user identity is supplied.",
+      "example": "OBS-01 documents an anonymous control with HTTP 200 and success: false, with no recorded changes or writes.",
+      "contribution": "A reference for separating transport, rejection, and observed effects.",
+      "limit": "That control proves neither absolute absence of effects nor a vulnerability."
+    },
+    "kind": "documented",
+    "source": {
+      "label": "OBS-01",
+      "url": "https://github.com/mxxieri/mxxieri/blob/main/anatomy-of-uncertainty/observations/OBS-01.md"
+    }
+  },
+  "users": {
+    "es": {
+      "what": "Dos identidades separadas, aunque tengan el mismo tipo de cuenta.",
+      "purpose": "Comparar la relación de propiedad sin confundirla con el rol.",
+      "example": "A y B son clientes. El pedido pertenece a A; estudiar qué ve B permite contrastar el acceso al mismo objeto.",
+      "contribution": "Una comparación entre propietario y otra identidad.",
+      "limit": "Una diferencia de respuesta necesita interpretarse con el objeto, el contexto y los efectos."
+    },
+    "en": {
+      "what": "Two separate identities, even if they have the same account type.",
+      "purpose": "Compare ownership without confusing it with a role.",
+      "example": "A and B are customers. A owns the order; examining what B sees compares access to the same object.",
+      "contribution": "A comparison between the owner and another identity.",
+      "limit": "A response difference must be interpreted with the object, context, and effects."
+    },
+    "kind": "conceptual"
+  },
+  "wp": {
+    "es": {
+      "what": "Categorías de permisos de una aplicación; no son personas concretas.",
+      "purpose": "Comparar funciones esperadas sin atribuir automáticamente todos los permisos a una cuenta.",
+      "example": "Un laboratorio local documentado usa administradores, encargado de tienda, editor, autor, colaborador, suscriptor y clientes.",
+      "contribution": "Una dimensión adicional para ordenar las comparaciones de acceso.",
+      "limit": "El nombre del rol no acredita qué permisos se comprobaron realmente."
+    },
+    "en": {
+      "what": "Application permission categories, not individual people.",
+      "purpose": "Compare expected responsibilities without assuming every permission assigned to an account.",
+      "example": "A documented local laboratory uses administrators, a shop manager, editor, author, contributor, subscriber, and customers.",
+      "contribution": "Another dimension for organizing access comparisons.",
+      "limit": "A role name does not establish which permissions were actually checked."
+    },
+    "kind": "documented"
+  },
+  "state": {
+    "es": {
+      "what": "La configuración y los datos con los que comienza y termina una operación.",
+      "purpose": "Saber si el escenario cambió y si la siguiente comparación parte de condiciones equivalentes.",
+      "example": "Dos lecturas del mismo pedido no son comparables si una empieza con otra sesión o con datos ya modificados.",
+      "contribution": "Las condiciones necesarias para interpretar y repetir una celda.",
+      "limit": "Un estado inicial desconocido puede hacer inconclusa la comparación."
+    },
+    "en": {
+      "what": "The configuration and data at the beginning and end of an operation.",
+      "purpose": "Establish changes and whether the next comparison starts under equivalent conditions.",
+      "example": "Two reads of the same order are not comparable if one starts with another session or already modified data.",
+      "contribution": "Conditions needed to interpret and repeat a cell.",
+      "limit": "An unknown initial state can make the comparison inconclusive."
+    },
+    "kind": "conceptual"
+  },
+  "obs": {
+    "es": {
+      "what": "Perspectivas complementarias de una interacción.",
+      "purpose": "Reunir lo externo y lo interno sin exigir que un instrumento lo vea todo.",
+      "example": "La red muestra una respuesta; el servidor puede registrar una comprobación; el estado permite contrastar un efecto.",
+      "contribution": "Observaciones distintas, con su cobertura y procedencia.",
+      "limit": "No se presupone que las cinco perspectivas se hayan capturado simultáneamente."
+    },
+    "en": {
+      "what": "Complementary perspectives on an interaction.",
+      "purpose": "Bring external and internal views together without expecting one instrument to see everything.",
+      "example": "The network shows a response; the server may record a check; state comparison examines an effect.",
+      "contribution": "Different observations with their coverage and provenance.",
+      "limit": "Simultaneous capture of all five perspectives is not assumed."
+    },
+    "kind": "conceptual"
+  },
+  "http": {
+    "es": {
+      "what": "La perspectiva externa de las comunicaciones entre cliente y servidor.",
+      "purpose": "Examinar método, destino, cabeceras, estado HTTP y contenido visible cuando la captura lo permite.",
+      "example": "En OBS-01, HTTP 200 acompañó success: false. El transporte satisfactorio no significó que la operación de negocio se aceptara.",
+      "contribution": "Lo que se solicitó y lo que se recibió dentro de la captura disponible.",
+      "limit": "No muestra por sí sola las decisiones internas ni certifica un cambio persistente. HTTPS depende de la visibilidad disponible."
+    },
+    "en": {
+      "what": "The external view of communications between client and server.",
+      "purpose": "Inspect method, destination, headers, HTTP status, and visible content when capture permits.",
+      "example": "In OBS-01, HTTP 200 accompanied success: false. Successful transport did not mean the business operation was accepted.",
+      "contribution": "What was requested and received within available capture coverage.",
+      "limit": "It does not itself show internal decisions or certify persistent changes. HTTPS depends on available visibility."
+    },
+    "kind": "documented",
+    "visual": {
+      "type": "http"
+    },
+    "source": {
+      "label": "OBS-01",
+      "url": "https://github.com/mxxieri/mxxieri/blob/main/anatomy-of-uncertainty/observations/OBS-01.md"
+    }
+  },
+  "java": {
+    "es": {
+      "what": "Observación de acontecimientos en puntos instrumentados del runtime Java.",
+      "purpose": "Relacionar una interacción visible con llamadas o eventos internos disponibles.",
+      "example": "Una aplicación realiza una llamada interna antes de enviar tráfico. Un punto Java autorizado podría registrar ese acontecimiento.",
+      "contribution": "Contexto del proceso y del punto observado que HTTP no expone directamente.",
+      "limit": "Solo ve los puntos instrumentados. La proximidad a una petición no demuestra que esa llamada la causó."
+    },
+    "en": {
+      "what": "Observation of events at instrumented Java runtime points.",
+      "purpose": "Relate a visible interaction to available internal calls or events.",
+      "example": "An application makes an internal call before sending traffic. An authorized Java point could record that event.",
+      "contribution": "Process and observation-point context not directly exposed by HTTP.",
+      "limit": "Only instrumented points are visible. Proximity to a request does not establish that the call caused it."
+    },
+    "kind": "conceptual"
+  },
+  "native": {
+    "es": {
+      "what": "Una perspectiva del proceso y de sus representaciones nativas.",
+      "purpose": "Investigar acontecimientos internos que no aparecen en una respuesta HTTP.",
+      "example": "Parte del comportamiento ocurre en una biblioteca nativa; una observación válida podría complementar la captura de red.",
+      "contribution": "Contexto del proceso, del módulo y del acontecimiento observado.",
+      "limit": "La cobertura depende del instrumento y la plataforma. Las fuentes revisadas no acreditan un circuito nativo completo para todos los ensayos."
+    },
+    "en": {
+      "what": "A perspective on a process and its native representations.",
+      "purpose": "Study internal events absent from an HTTP response.",
+      "example": "Part of the behavior occurs inside a native library; a valid observation could complement network capture.",
+      "contribution": "Process, module, and observed-event context.",
+      "limit": "Coverage depends on the instrument and platform. Reviewed sources do not establish a complete native path for every trial."
+    },
+    "kind": "conceptual"
+  },
+  "modules": {
+    "es": {
+      "what": "El proceso en ejecución y los módulos que forman parte de su contexto.",
+      "purpose": "Comprobar a qué ejecución pertenece una observación interna.",
+      "example": "Tras reiniciar una aplicación, una referencia del proceso anterior no debe tratarse como si perteneciera a la nueva sesión.",
+      "contribution": "Identidad de sesión y contexto para interpretar observaciones nativas.",
+      "limit": "Reconocer un módulo no equivale a observar todas sus funciones ni a conocer su efecto."
+    },
+    "en": {
+      "what": "The running process and modules within its context.",
+      "purpose": "Establish which execution an internal observation belongs to.",
+      "example": "After an application restarts, a reference from its previous process must not be treated as belonging to the new session.",
+      "contribution": "Session identity and context for interpreting native observations.",
+      "limit": "Recognizing a module does not mean observing every function or knowing its effect."
+    },
+    "kind": "conceptual"
+  },
+  "symbols": {
+    "es": {
+      "what": "Referencias que ayudan a ubicar e interpretar puntos internos concretos.",
+      "purpose": "Dar significado a una observación dentro del contexto correcto del proceso.",
+      "example": "Un nombre de función puede orientar la búsqueda; todavía hay que comprobar que el punto corresponde a esa versión y sesión.",
+      "contribution": "Una referencia específica para interpretar el acontecimiento observado.",
+      "limit": "Un nombre o punto disponible no prueba que se haya ejecutado ni que exista un fallo."
+    },
+    "en": {
+      "what": "References that help locate and interpret specific internal points.",
+      "purpose": "Give an observation meaning within the correct process context.",
+      "example": "A function name may guide investigation; the point still needs to match the version and session.",
+      "contribution": "A specific reference for interpreting the observed event.",
+      "limit": "An available name or point does not establish execution or a defect."
+    },
+    "kind": "conceptual"
+  },
+  "server": {
+    "es": {
+      "what": "Acontecimientos registrados dentro del servidor por un productor disponible.",
+      "purpose": "Contrastar una respuesta externa con decisiones o interacciones internas observadas.",
+      "example": "OBS-01 conserva un inicio de petición y una comprobación de permiso denegada, unidos por el mismo identificador original de petición.",
+      "contribution": "Contexto interno relacionado mediante una referencia explícita, no solo por tiempo.",
+      "limit": "La comprobación de arranque no demuestra por sí sola la causa del rechazo de negocio."
+    },
+    "en": {
+      "what": "Events recorded inside the server by an available producer.",
+      "purpose": "Compare an external response with observed internal decisions or interactions.",
+      "example": "OBS-01 retains request-start and denied permission-check events sharing the original request identifier.",
+      "contribution": "Internal context linked by an explicit reference rather than time alone.",
+      "limit": "The startup check does not itself establish the cause of the business rejection."
+    },
+    "kind": "documented",
+    "source": {
+      "label": "OBS-01",
+      "url": "https://github.com/mxxieri/mxxieri/blob/main/anatomy-of-uncertainty/observations/OBS-01.md"
+    }
+  },
+  "persist": {
+    "es": {
+      "what": "Datos que pueden compararse antes y después de una interacción.",
+      "purpose": "Distinguir lo que una respuesta dice de lo que quedó registrado.",
+      "example": "Si una operación responde HTTP 200, pero la nota guardada continúa como A, no se ha observado el cambio a B esperado.",
+      "contribution": "La diferencia observable entre los estados disponibles.",
+      "limit": "Ausencia de cambios registrados no prueba ausencia absoluta de efectos; una escritura también puede ser auxiliar."
+    },
+    "en": {
+      "what": "Data that can be compared before and after an interaction.",
+      "purpose": "Distinguish what a response says from what was recorded.",
+      "example": "If an operation returns HTTP 200 but the stored note remains A, the expected change to B has not been observed.",
+      "contribution": "The observable difference between available states.",
+      "limit": "No recorded changes do not prove absolute absence of effects; a write may also be auxiliary."
+    },
+    "kind": "conceptual",
+    "visual": {
+      "type": "state"
+    }
+  },
+  "corr": {
+    "es": {
+      "what": "La relación entre observaciones compatibles y su contexto.",
+      "purpose": "Identificar qué registros pueden examinarse juntos y con qué incertidumbre.",
+      "example": "Dos acontecimientos comparten un identificador de petición y ámbito; eso los relaciona sin demostrar que uno causó al otro.",
+      "contribution": "Vínculos explícitos, cobertura y candidatos temporales cuando corresponde.",
+      "limit": "La cercanía temporal no prueba causalidad ni independencia entre fuentes."
+    },
+    "en": {
+      "what": "The relationship between compatible observations and their context.",
+      "purpose": "Identify records that may be examined together and with what uncertainty.",
+      "example": "Two events share a request identifier and scope; this relates them without establishing that one caused the other.",
+      "contribution": "Explicit links, coverage, and temporal candidates where applicable.",
+      "limit": "Time proximity proves neither causality nor source independence."
+    },
+    "kind": "conceptual"
+  },
+  "coverage": {
+    "es": {
+      "what": "El origen de cada observación y lo que su instrumento pudo ver.",
+      "purpose": "Distinguir ausencia de un efecto de ausencia de captura.",
+      "example": "Si el laboratorio no atraviesa el proxy, puede haber eventos del servidor sin un flujo de red asociado.",
+      "contribution": "Una explicación de qué fuentes existen y cuáles faltan.",
+      "limit": "No capturar un acontecimiento no demuestra que no haya ocurrido."
+    },
+    "en": {
+      "what": "The origin of each observation and what its instrument could see.",
+      "purpose": "Distinguish an absent effect from missing capture.",
+      "example": "If the laboratory does not pass through the proxy, server events may exist without an associated network flow.",
+      "contribution": "An explanation of available and missing sources.",
+      "limit": "Failure to capture an event does not establish that it never occurred."
+    },
+    "kind": "conceptual"
+  },
+  "uncertainty": {
+    "es": {
+      "what": "Lo que todavía no puede ordenarse o relacionarse con suficiente respaldo.",
+      "purpose": "Conservar ambigüedad y contradicciones en vez de elegir una explicación conveniente.",
+      "example": "Una observación nativa coincide con dos peticiones posibles; ambas siguen siendo candidatas si no hay una relación que las distinga.",
+      "contribution": "Los vínculos posibles y los datos que faltan para separarlos.",
+      "limit": "Relojes incompatibles o sin incertidumbre suficiente pueden impedir establecer el orden."
+    },
+    "en": {
+      "what": "What cannot yet be ordered or related with sufficient support.",
+      "purpose": "Retain ambiguity and contradictions instead of choosing a convenient explanation.",
+      "example": "A native observation matches two possible requests; both remain candidates without a distinguishing relationship.",
+      "contribution": "Possible links and the missing information needed to distinguish them.",
+      "limit": "Incompatible clocks or inadequate uncertainty information may prevent establishing order."
+    },
+    "kind": "conceptual"
+  },
+  "hunt": {
+    "es": {
+      "what": "El motor experimental que organiza y controla comparaciones.",
+      "purpose": "Contrastar una hipótesis mediante matrices, controles y políticas.",
+      "example": "La misma operación se estudia con el propietario, otra identidad y un control; se comparan respuestas y efectos.",
+      "contribution": "Celdas, evidencia y decisiones con condiciones de ejecución explícitas.",
+      "limit": "Organizar un experimento no garantiza encontrar una vulnerabilidad."
+    },
+    "en": {
+      "what": "The experimental engine that organizes and controls comparisons.",
+      "purpose": "Examine a hypothesis using matrices, controls, and policy.",
+      "example": "The same operation is examined with the owner, another identity, and a control; responses and effects are compared.",
+      "contribution": "Cells, evidence, and decisions with explicit execution conditions.",
+      "limit": "Organizing an experiment does not guarantee finding a vulnerability."
+    },
+    "kind": "conceptual"
+  },
+  "hyp": {
+    "es": {
+      "what": "Una pregunta comprobable y una organización de casos para contrastarla.",
+      "purpose": "Variar identidad, operación o estado sin perder las condiciones de cada comparación.",
+      "example": "Una matriz compara el mismo pedido: A como propietario y B como otro cliente. Cada combinación es una celda.",
+      "contribution": "Resultados ordenados por caso, con su contexto y efecto observado.",
+      "limit": "Una celda aceptada o diferente no es automáticamente un hallazgo."
+    },
+    "en": {
+      "what": "A testable question and an arrangement of cases for examining it.",
+      "purpose": "Vary identity, operation, or state while retaining comparison conditions.",
+      "example": "A matrix compares the same order with A as owner and B as another customer. Each combination is a cell.",
+      "contribution": "Results organized by case, context, and observed effect.",
+      "limit": "An accepted or different cell is not automatically a finding."
+    },
+    "kind": "conceptual",
+    "visual": {
+      "type": "matrix"
+    }
+  },
+  "approval": {
+    "es": {
+      "what": "La comprobación de políticas y la decisión humana cuando corresponde.",
+      "purpose": "Evitar que un plan o un modelo se atribuya permiso para ejecutar operaciones.",
+      "example": "Una operación sujeta a aprobación espera la decisión humana; si se rechaza, no debe ejecutarse.",
+      "contribution": "Una decisión de ejecución separada de la interpretación técnica.",
+      "limit": "Aprobar no prueba seguridad ni validez de la hipótesis. Este mapa no solicita ni ejecuta operaciones."
+    },
+    "en": {
+      "what": "Policy checks and a human decision when required.",
+      "purpose": "Prevent a plan or model from granting itself permission to execute operations.",
+      "example": "An operation requiring approval waits for a human decision; rejection means it must not execute.",
+      "contribution": "An execution decision separate from technical interpretation.",
+      "limit": "Approval proves neither security nor hypothesis validity. This map requests and executes no operations."
+    },
+    "kind": "conceptual"
+  },
+  "control": {
+    "es": {
+      "what": "Una comparación de referencia y la repetición bajo condiciones conocidas.",
+      "purpose": "Distinguir el comportamiento investigado de un efecto normal o de un escenario inválido.",
+      "example": "Se compara una operación permitida al propietario con otra identidad sobre el mismo objeto; si el control falla, la conclusión queda pendiente.",
+      "contribution": "Una base para interpretar diferencias y comprobar si se repiten.",
+      "limit": "Un control inválido no respalda una conclusión positiva ni negativa."
+    },
+    "en": {
+      "what": "A reference comparison and repetition under known conditions.",
+      "purpose": "Distinguish investigated behavior from normal effects or an invalid scenario.",
+      "example": "Compare an operation permitted to the owner with another identity on the same object; a failed control leaves the conclusion pending.",
+      "contribution": "A basis for interpreting differences and checking whether they recur.",
+      "limit": "An invalid control supports neither a positive nor a negative conclusion."
+    },
+    "kind": "conceptual"
+  },
+  "decision": {
+    "es": {
+      "what": "La interpretación del resultado dentro de la evidencia disponible.",
+      "purpose": "Distinguir hipótesis respaldadas, refutadas e inconclusas.",
+      "example": "Si la respuesta indica rechazo, pero aparece un cambio de estado, se conserva la contradicción y se requiere recontrol.",
+      "contribution": "Una conclusión acotada o una razón explícita para no concluir.",
+      "limit": "Una clase automática no demuestra impacto, autorización indebida ni una vulnerabilidad."
+    },
+    "en": {
+      "what": "Interpretation of an outcome within available evidence.",
+      "purpose": "Distinguish supported, refuted, and inconclusive hypotheses.",
+      "example": "If the response indicates rejection but a state change appears, preserve the contradiction and require another control.",
+      "contribution": "A bounded conclusion or an explicit reason not to conclude.",
+      "limit": "An automatic classification does not establish impact, improper authorization, or a vulnerability."
+    },
+    "kind": "conceptual"
+  },
+  "out": {
+    "es": {
+      "what": "La conservación de resultados y su contexto para revisarlos después.",
+      "purpose": "Mantener separados los registros, la interpretación y el conocimiento reutilizable.",
+      "example": "Se conserva un control rechazado junto con sus condiciones; el informe explica su alcance sin presentarlo como un fallo.",
+      "contribution": "Una base documental para revisar, comunicar y aprender.",
+      "limit": "Conservar un registro no valida automáticamente su interpretación."
+    },
+    "en": {
+      "what": "Preservation of results and context for later review.",
+      "purpose": "Keep records, interpretation, and reusable knowledge distinct.",
+      "example": "A rejected control is retained with its conditions; a report explains its scope without presenting it as a defect.",
+      "contribution": "A documentary basis for review, communication, and learning.",
+      "limit": "Preserving a record does not automatically validate its interpretation."
+    },
+    "kind": "conceptual"
+  },
+  "sealed": {
+    "es": {
+      "what": "Celdas y archivos conservados con referencias de integridad y procedencia.",
+      "purpose": "Comprobar los registros frente a las referencias guardadas del ensayo.",
+      "example": "En la edición de OBS-01 se recalcularon hashes y cadena de eventos originales; coincidieron con su manifiesto.",
+      "contribution": "Trazabilidad de lo conservado respecto a una referencia local.",
+      "limit": "La integridad no certifica verdad, completitud o independencia del sensor."
+    },
+    "en": {
+      "what": "Cells and files retained with integrity and provenance references.",
+      "purpose": "Check records against the trial’s stored references.",
+      "example": "During OBS-01 preparation, original hashes and the event chain were recalculated and matched the manifest.",
+      "contribution": "Traceability of preserved material against a local reference.",
+      "limit": "Integrity does not certify sensor truth, completeness, or independence."
+    },
+    "kind": "documented",
+    "source": {
+      "label": "OBS-01",
+      "url": "https://github.com/mxxieri/mxxieri/blob/main/anatomy-of-uncertainty/observations/OBS-01.md"
+    }
+  },
+  "memory": {
+    "es": {
+      "what": "Experiencias conservadas con resultados, condiciones y referencias.",
+      "purpose": "Recuperar qué se observó y qué controles importaban en una investigación anterior.",
+      "example": "Un rechazo sin efecto observado puede conservarse. Después ayuda a diseñar un control, no a asegurar el resultado de otra aplicación.",
+      "contribution": "Resultados positivos, negativos e inconclusos, con contexto reutilizable.",
+      "limit": "Una síntesis aportada nace como hipótesis. Recuperar una experiencia no la convierte en un hecho universal."
+    },
+    "en": {
+      "what": "Preserved experiences with outcomes, conditions, and references.",
+      "purpose": "Retrieve previous observations and the controls that mattered.",
+      "example": "A rejection without observed effect can be retained too. Later it can guide a control, not guarantee another application’s outcome.",
+      "contribution": "Positive, negative, and inconclusive results with reusable context.",
+      "limit": "Submitted synthesis starts as a hypothesis. Retrieving an experience does not make it a universal fact."
+    },
+    "kind": "conceptual"
+  },
+  "report": {
+    "es": {
+      "what": "La comunicación revisada de una observación y de sus límites.",
+      "purpose": "Permitir que otra persona distinga lo observado de lo inferido y de lo pendiente.",
+      "example": "OBS-01 presenta HTTP 200, rechazo y ausencia de cambios registrados; también explica lo que esos campos no demuestran.",
+      "contribution": "Una explicación verificable de la evidencia seleccionada y su alcance.",
+      "limit": "Un informe claro no sustituye los registros ni convierte un control en un hallazgo."
+    },
+    "en": {
+      "what": "Reviewed communication of an observation and its limits.",
+      "purpose": "Help another person distinguish observations, inferences, and unresolved questions.",
+      "example": "OBS-01 presents HTTP 200, rejection, and no recorded changes, while explaining what those fields do not establish.",
+      "contribution": "A checkable account of selected evidence and its scope.",
+      "limit": "A clear report does not replace records or turn a control into a finding."
+    },
+    "kind": "documented",
+    "source": {
+      "label": "OBS-01",
+      "url": "https://github.com/mxxieri/mxxieri/blob/main/anatomy-of-uncertainty/observations/OBS-01.md"
+    }
+  },
+  "interaction": {
+    "es": {
+      "what": "La acción de una identidad sobre una entidad del escenario.",
+      "purpose": "Crear una comparación con un actor, objeto y condiciones definidos.",
+      "example": "El cliente B consulta el pedido de A dentro del laboratorio autorizado. Se observa la respuesta y cualquier efecto registrado.",
+      "contribution": "La operación concreta que conecta el escenario con sus observaciones.",
+      "limit": "La escena es conceptual: esta página no envía peticiones ni ejecuta una investigación."
+    },
+    "en": {
+      "what": "An identity’s action on an entity in the scenario.",
+      "purpose": "Create a comparison with a defined actor, object, and conditions.",
+      "example": "Customer B requests A’s order inside the authorized laboratory. The response and any recorded effects are examined.",
+      "contribution": "The operation connecting the scenario to its observations.",
+      "limit": "This is a conceptual scene: the page sends no requests and runs no investigation."
+    },
+    "kind": "conceptual"
+  }
+};
+const lessonLabels={es:{what:"Qué es",purpose:"Para qué sirve",example:"Ejemplo",contribution:"Qué aporta",limit:"Límite",conceptual:"Ejemplo conceptual",documented:"Ejemplo documentado",source:"Fuente pública"},en:{what:"What it is",purpose:"What it is for",example:"Example",contribution:"What it contributes",limit:"Limit",conceptual:"Conceptual example",documented:"Documented example",source:"Public source"}};
+const lessonColors={root:"#b9df92",lab:"#dca46e",obs:"#86b6ed",internal:"#bc9ee6",corr:"#77c9d1",hunt:"#d8c278",out:"#91cf9f"};
+function learningTable(type){
+ const table=document.createElement("table");table.className="learning-table";
+ const en=lang===1;let caption,headers,rows;
+ if(type==="http"){caption=en?"OBS-01 · selected recorded fields":"OBS-01 · campos registrados seleccionados";headers=en?["Field","Recorded"]:["Campo","Registrado"];rows=[["HTTP","200"],["success","false"],[en?"Recorded changes":"Cambios registrados",en?"None":"Ninguno"]];}
+ else if(type==="state"){caption=en?"Conceptual · expected note B":"Conceptual · se esperaba la nota B";headers=en?["Before","After"]:["Antes","Después"];rows=[[en?"Note A":"Nota A",en?"Note A":"Nota A"]];}
+ else if(type==="matrix"){caption=en?"Conceptual · same operation and state":"Conceptual · misma operación y estado";headers=en?["Identity","Relation to order"]:["Identidad","Relación con pedido"];rows=[["A",en?"Owner":"Propietario"],["B",en?"Other customer":"Otro cliente"]];}
+ else return null;
+ const cap=document.createElement("caption");cap.textContent=caption;table.append(cap);
+ const head=document.createElement("thead"),hr=document.createElement("tr");for(const text of headers){const th=document.createElement("th");th.scope="col";th.textContent=text;hr.append(th);}head.append(hr);table.append(head);
+ const body=document.createElement("tbody");for(const row of rows){const tr=document.createElement("tr");for(const text of row){const td=document.createElement("td");td.textContent=text;tr.append(td);}body.append(tr);}table.append(body);return table;
+}
+function renderLearning(id){
+ const box=$("detailLearning"),lesson=LESSONS[id];box.replaceChildren();$("detailText").hidden=!!lesson;if(!lesson)return;
+ const locale=lang?"en":"es",labels=lessonLabels[locale];box.style.setProperty("--learning-accent",lessonColors[group(id)]||lessonColors.root);
+ for(const field of ["what","purpose","example","contribution","limit"]){
+  const text=lesson[locale][field];if(!text)continue;
+  const card=document.createElement("section");card.className="learning-card "+field;card.dataset.section=field;
+  const heading=document.createElement("h3");heading.textContent=labels[field];card.append(heading);
+  if(field==="example"){const badge=document.createElement("p");badge.className="lesson-badge";badge.textContent=labels[lesson.kind];card.append(badge);}
+  const p=document.createElement("p");p.textContent=text;card.append(p);
+  if(field==="example"&&lesson.visual){const table=learningTable(lesson.visual.type);if(table)card.append(table);}
+  if(field==="example"&&lesson.source){const source=document.createElement("p");source.className="lesson-source";const a=document.createElement("a");a.href=lesson.source.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent=labels.source+": "+lesson.source.label;source.append(a);card.append(source);}
+  box.append(card);
+ }
+ box.closest(".detail").scrollTop=0;
+}
+
+function detail(){const n=by.get(selected);$("detailTitle").textContent=n[2+lang];$("detailText").textContent=n[4+lang];renderLearning(selected);const box=$("related");box.replaceChildren();const ids=neighbors(selected);if(ids.length){const label=document.createElement("p");label.textContent=lang?"Related components":"Componentes relacionados";box.append(label);for(const id of ids){const b=document.createElement("button");b.type="button";b.textContent=by.get(id)[2+lang]+" →";b.onclick=()=>reveal(id);box.append(b);}}}
 function sizing(){stage.style.width=width*scale+"px";stage.style.height=height*scale+"px";canvas.style.transform="scale("+scale+")";}
 function render(focusId){const pos=new Map();let cursor=24;const gap=30,w=188,h=86,dy=142;
 function place(id,depth){const kids=expanded.has(id)?children(id):[];let x;if(kids.length){const a=kids.map(n=>place(n[0],depth+1));x=(a[0]+a[a.length-1])/2;}else{x=cursor;cursor+=w+gap;}pos.set(id,{x,y:24+depth*dy});return x;}
