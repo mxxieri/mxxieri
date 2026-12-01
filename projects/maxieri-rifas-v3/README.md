@@ -1,40 +1,46 @@
 # Maxieri Rifas v3
 
-**Cada número tiene una historia. / Every number has a story.**
+**Más allá de un boleto / Beyond a Ticket**
+
+*Cada número tiene una historia. / Every number has a story.*
 
 [Volver al portafolio / Back to the portfolio](../../README.md#maxieri-rifas-v3)
 
 ## Una necesidad real / A real need
 
-**ES.** Maxieri Rifas nació de un pequeño emprendimiento personal y una pregunta sencilla: después de entregar su dinero, ¿cómo puede alguien comprobar que su participación quedó registrada? La respuesta que buscó el proyecto fue dar a cada número un estado consultable, un boleto y una historia. La interfaz azul oscuro, blanca y dorada acompaña esa intención: hacer visible un proceso que antes dependía de la palabra de quien organizaba la rifa.
+**ES.** Cuando desarrollé Maxieri Rifas para un pequeño emprendimiento personal, me hice una pregunta: después de entregar su dinero, ¿cómo puede alguien comprobar que su participación quedó registrada?
 
-**EN.** Maxieri Rifas grew out of a small personal venture and a simple question: after handing over their money, how can someone check that their participation was recorded? The project sought to give each number a visible status, a ticket, and a history. Its navy, white, and gold interface supports that intention: making visible a process that previously depended on the organizer’s word.
+No quería que la única referencia del participante fuera la palabra de quien organizaba la rifa. Quería darle algo que pudiera consultar por sí mismo: un número con un estado visible, un boleto y un historial. De ahí nació la idea de la **transparencia verificable**.
 
-> **Etapa / Stage.** Las imágenes muestran la **versión restaurada localmente**, con fechas de archivo del **28 de noviembre de 2026**. El uso comercial anterior a pequeña escala forma parte de la historia relatada por Mxxieri; estas capturas no son registros de esas ventas ni acreditan cifras comerciales. / These images show the **locally restored version**, with filenames dated **28 November 2026**. Earlier small-scale commercial use is part of Mxxieri’s account of the project; these images are not records of those sales or evidence of commercial figures.
+**EN.** When I developed Maxieri Rifas for a small personal venture, I asked myself a question: after handing over their money, how can someone check that their participation was recorded?
+
+I did not want the organizer's word to be the participant's only reference. I wanted to give them something they could inspect for themselves: a number with a visible status, a ticket, and a history. That is where the idea of **verifiable transparency** came from.
+
+> **Etapa / Stage.** Las imágenes muestran la **versión restaurada localmente**, con fechas de archivo del **28 de noviembre de 2026**. El proyecto se utilizó anteriormente a pequeña escala en mi emprendimiento; las capturas documentan su restauración, no las ventas de aquella etapa. / These images show the **locally restored version**, with filenames dated **28 November 2026**. I previously used the project on a small commercial scale in my venture; the screenshots document its restoration, not sales from that period.
 
 ## 01. La promesa de la portada / The promise on the home page
 
 [![Portada original de Maxieri Rifas, restauración local / Original Maxieri Rifas home page, local restoration](images/01-purpose.png)](images/01-purpose.png)
 
-**ES.** «Transparencia verificable» aparece junto al acceso para verificar un número. La consulta se presenta como parte central del servicio: la persona debe poder volver y comprobar su participación.
+**ES.** «Transparencia verificable» aparece junto al acceso para verificar un número. Para mí, la posibilidad de volver y comprobar una participación debía ser parte central del servicio, no una opción escondida.
 
-**EN.** “Verifiable transparency” appears beside the number-verification entry point. Checking a record is central to the service: a participant should be able to return and inspect their participation.
+**EN.** “Verifiable transparency” appears beside the number-verification entry point. For me, the ability to return and check a participation record had to be central to the service, not a hidden option.
 
 ## 02. Elegir con información / Choosing with information
 
 [![Disponibilidad de números: 99 disponibles y uno vendido en la restauración / Number availability: 99 available and one sold in the restoration](images/02-availability.png)](images/02-availability.png)
 
-**ES.** El tablero distingue disponibilidad y estado: esta toma conserva **99 disponibles, 0 reservados y 1 vendido**; el número 10 aparece rojo. Los recuentos ayudan a orientar la elección sin depender de una lista que solo conoce el organizador.
+**ES.** El tablero distingue disponibilidad y estado: esta toma conserva **99 disponibles, 0 reservados y 1 vendido**; el número 10 aparece rojo. Quería que elegir un número comenzara con información visible para todos, no con una lista que solo conociera el organizador.
 
-**EN.** The board distinguishes availability and status: this view retains **99 available, 0 reserved, and 1 sold**, with number 10 in red. The counts help guide a choice without relying on a list known only to the organizer.
+**EN.** The board distinguishes availability and status: this view retains **99 available, 0 reserved, and 1 sold**, with number 10 in red. I wanted choosing a number to begin with information visible to everyone, not a list known only to the organizer.
 
 ## 03. Organizar antes de registrar / Organizing before recording
 
 [![Panel administrativo sin rifas ni ingresos en esta toma local / Administrative dashboard with no raffles or revenue in this local view](images/03-administration.png)](images/03-administration.png)
 
-**ES.** El panel reúne rifas, reservas, ventas e ingresos. Aquí está vacío: conserva el punto de partida de la restauración, no un balance del emprendimiento histórico. Separar administración y consulta pública organiza dos necesidades distintas.
+**ES.** El panel reúne rifas, reservas, ventas e ingresos. Aquí está vacío: conserva el punto de partida de la restauración, no un balance del emprendimiento histórico. Separé la administración de la consulta pública porque organizar una rifa y comprobar una participación son necesidades distintas.
 
-**EN.** The dashboard brings raffles, reservations, sales, and revenue together. It is empty here: a starting point in the restoration, not a statement of historical business activity. Separate administrative and public views serve different needs.
+**EN.** The dashboard brings raffles, reservations, sales, and revenue together. It is empty here: a starting point in the restoration, not a statement of historical business activity. I separated administration from public lookup because organizing a raffle and checking participation serve different needs.
 
 ## 04. Registrar una participación / Recording a participation
 
@@ -50,9 +56,9 @@
   <a href="images/05-ticket.png"><img src="images/05-ticket.png" width="340" alt="Printable ticket from the local restoration; QR code, buyer name, and local URL fully redacted." /></a>
 </p>
 
-**ES.** El boleto vincula el número con el estado y los datos del sorteo; su diseño incorpora un QR hacia la consulta pública. Esta toma procede de la vista de impresión local. El QR, el nombre del comprador y la dirección local están ocultos; no se ha sustituido el código por otro inventado.
+**ES.** Quería que el participante pudiera llevarse una referencia y regresar a ella. El boleto vincula el número con el estado y los datos del sorteo; su diseño incorpora un QR hacia la consulta pública. Esta toma procede de la vista de impresión local. El QR, el nombre del comprador y la dirección local están ocultos; no se ha sustituido el código por otro inventado.
 
-**EN.** The ticket connects a number with its status and raffle information; its design includes a QR link to the public lookup. This crop comes from the local print view. The QR code, buyer name, and local address are hidden; no invented replacement code was added.
+**EN.** I wanted participants to take a reference with them and return to it. The ticket connects a number with its status and raffle information; its design includes a QR link to the public lookup. This crop comes from the local print view. The QR code, buyer name, and local address are hidden; no invented replacement code was added.
 
 ## 06. Volver y comprobar / Returning to check
 
@@ -60,9 +66,9 @@
   <a href="images/06-public-history.png"><img src="images/06-public-history.png" width="400" alt="Public number-10 lookup and sale-history entry in the local restoration, with QR and buyer name redacted." /></a>
 </p>
 
-**ES.** La consulta pública muestra el número 10 como vendido y una entrada «Venta de número» en su historial. El comprador y el QR están cubiertos. La fecha de registro y la del historial son distintas en el original y se conservan: esta selección no resuelve esa diferencia ni transforma un registro administrativo en una certificación independiente.
+**ES.** Aquí se completa el recorrido que quería ofrecer: elegir, registrar y volver a consultar. La consulta pública muestra el número 10 como vendido y una entrada «Venta de número» en su historial. El comprador y el QR están cubiertos. La fecha de registro y la del historial son distintas en el original y se conservan: esta selección no resuelve esa diferencia ni transforma un registro administrativo en una certificación independiente.
 
-**EN.** The public lookup shows number 10 as sold and a “Number sale” entry in its history. The buyer and QR are covered. The registration and history timestamps differ in the original and are retained: this selection does not resolve that difference or turn an administrative record into independent certification.
+**EN.** This completes the journey I wanted to offer: choose, record, and return to check. The public lookup shows number 10 as sold and a “Number sale” entry in its history. The buyer and QR are covered. The registration and history timestamps differ in the original and are retained: this selection does not resolve that difference or turn an administrative record into independent certification.
 
 ## Decisiones que sostienen el propósito / Decisions behind the purpose
 
@@ -80,6 +86,14 @@
 **ES.** Ese es el sentido de la transparencia verificable en este proyecto: permitir consultar lo que el sistema registra y dejar una referencia para volver a ello. La calidad de los datos y la responsabilidad de quien los administra siguen siendo parte del problema de confianza.
 
 **EN.** That is what verifiable transparency means in this project: making the system’s records inspectable and providing a reference to return to them. Data quality and the administrator’s responsibility remain part of the trust problem.
+
+## Una pregunta que une mis proyectos / A question that connects my projects
+
+**ES.** Maxieri Rifas y PrimeHook pertenecen a ámbitos distintos, pero encuentro una relación entre sus propósitos. En uno buscaba hacer consultable una participación; en el otro, comprender el comportamiento del software mediante distintas observaciones. En ambos me interesa que una afirmación pueda contrastarse con un registro, sin confundir ese registro con una garantía absoluta de verdad.
+
+**EN.** Maxieri Rifas and PrimeHook belong to different domains, but I see a connection between their purposes. In one, I wanted to make a participation record accessible; in the other, to understand software behavior through different observations. In both, I am interested in comparing a claim with a record without treating that record as an absolute guarantee of truth.
+
+[Anatomía de la incertidumbre / Anatomy of Uncertainty](../../anatomy-of-uncertainty/README.md)
 
 ## Sobre esta selección / About this selection
 
