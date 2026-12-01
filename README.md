@@ -126,6 +126,16 @@ Built with PHP, MySQL, and JavaScript, it incorporates authentication, administr
 
 It was deployed to production and used commercially on a small scale. Its guiding principle is **verifiable transparency**. I now preserve its historical version and have restored its functionality in a local environment.
 
+<p>
+  <a href="projects/maxieri-rifas-v3/README.md"><img src="projects/maxieri-rifas-v3/images/01-purpose.png" width="480" align="top" alt="Maxieri Rifas home page: verifiable transparency, shown in the local restoration." /></a>
+  <a href="projects/maxieri-rifas-v3/README.md"><img src="projects/maxieri-rifas-v3/images/06-public-history.png" width="240" align="top" alt="Public participation lookup and history in the local restoration; buyer and QR redacted." /></a>
+</p>
+
+*ES · Portada y consulta pública de la restauración local, nov 2026. Datos personales y QR ocultos; estas tomas no documentan las ventas comerciales históricas.*  
+*EN · Home page and public lookup from the local restoration, Nov 2026. Personal details and QR redacted; these views do not document historical commercial sales.*
+
+**[Recorrer la galería de Maxieri Rifas v3 · Explore the Maxieri Rifas v3 gallery](projects/maxieri-rifas-v3/README.md)**
+
 ### RouterLaB
 
 Experimental infrastructure for networking, routing, traffic interception, and communications observability in environments I own or am authorized to test.
