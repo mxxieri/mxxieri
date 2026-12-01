@@ -6,11 +6,11 @@
 
 ## Una llave antes de ser una llave
 
-Antes de que una aplicación pudiera reconocer el dispositivo, había otra pregunta: ¿podía una placa demostrar que conservaba una identidad sin entregar el secreto que la sostenía?
+Necesitaba una llave de autenticación. Con los componentes que tenía a mi alcance decidí explorar una alternativa propia. Antes de que una aplicación pudiera reconocer el dispositivo, había otra pregunta: ¿podía una placa demostrar que conservaba una identidad sin entregar el secreto que la sostenía?
 
-PrimeKey es el nombre provisional que recibe aquí ese recorrido. El proyecto original se desarrolló como un laboratorio ESP32 de identidad y autenticación. La reconstrucción conserva sus etapas: una firma válida no equivale todavía a una identidad duradera, y una llave detectada no equivale todavía a una cuenta protegida con ella.
+Llamo PrimeKey a ese recorrido. Empecé desarrollando un laboratorio de identidad y autenticación sobre ESP32. La reconstrucción conserva sus etapas: una firma válida no equivale todavía a una identidad duradera, y una llave detectada no equivale todavía a una cuenta protegida con ella.
 
-El interés no termina en reemplazar una contraseña. Está en comprender qué afirma cada componente y qué hace falta observar para creerle. El código, los intentos fallidos y las comprobaciones históricas forman parte de la misma historia.
+Mi interés no termina en reemplazar una contraseña. Quiero comprender qué afirma cada componente y qué hace falta observar para creerle. El código, los intentos fallidos y las comprobaciones históricas forman parte de la misma historia.
 
 ## 1. Conseguir una firma no era suficiente
 
@@ -54,7 +54,7 @@ El arranque del puente comprueba GetInfo antes de presentar la llave virtual. Lo
 
 ## 6. Detectar, registrar y autenticar
 
-Mxxieri indica que las aplicaciones ya detectan la llave. Los registros revisados respaldan además la detección mediante Linux/python-fido2. Es un avance concreto: el sistema dejó de ser solamente una conversación serie que requería un cliente especial.
+Hoy observo que las aplicaciones ya detectan la llave. Los registros revisados respaldan además la detección mediante Linux/python-fido2. Es un avance concreto: el sistema dejó de ser solamente una conversación serie que requería un cliente especial.
 
 La siguiente afirmación exige otra evidencia. El registro y la autenticación completos aparecen en las pruebas del núcleo con un servidor de biblioteca y un simulador. En el hardware CTAP se documentan GetInfo, espera de presencia y cancelación sin crear una credencial. No se encontró un registro que cierre el ciclo completo navegador → puente → ESP32 → registro → autenticación posterior.
 
@@ -68,7 +68,9 @@ Por eso el proyecto no se presenta como una llave certificada FIDO2. La [certifi
 
 Quedan preguntas para una etapa futura: cerrar un flujo completo con el hardware, contrastar persistencia de las nuevas credenciales tras reinicio y evaluar compatibilidad y protección del almacenamiento. Son pendientes documentales y técnicos, no pruebas realizadas ni una autorización para ejecutarlas durante esta entrega.
 
-Construir PrimeKey permitió que una pregunta inicial se volviera más precisa. La placa aprendió a responder en más capas; la documentación debe conservar exactamente hasta dónde llegó cada respuesta.
+No terminé con una llave certificada, pero sí con algo que antes no tenía: una comprensión más precisa de las capas que separan una firma criptográfica de una autenticación completa. Construir PrimeKey me permitió transformar una necesidad en un aprendizaje concreto. Como en Maxieri Rifas y PrimeHook, lo importante no es solamente lo que un sistema afirma, sino aquello que puedo comprobar.
+
+La placa aprendió a responder en más capas; mi documentación debe conservar exactamente hasta dónde llegó cada respuesta.
 
 **More curiosity than resources. More questions than certainties.**
 
