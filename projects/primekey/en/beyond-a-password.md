@@ -6,11 +6,11 @@
 
 ## A key before it became a key
 
-Before an application could recognize the device, there was another question: could a board demonstrate that it retained an identity without handing over the secret behind it?
+I needed an authentication key. With the components I had available, I decided to explore an alternative of my own. Before an application could recognize the device, there was another question: could a board demonstrate that it retained an identity without handing over the secret behind it?
 
-PrimeKey is the provisional name given to that journey here. The original project developed as an ESP32 identity and authentication laboratory. This reconstruction preserves its stages: a valid signature is not yet a lasting identity, and a detected key is not yet an account protected by it.
+I call that journey PrimeKey. I began by developing an ESP32 identity and authentication laboratory. This reconstruction preserves its stages: a valid signature is not yet a lasting identity, and a detected key is not yet an account protected by it.
 
-The interest goes beyond replacing a password. It lies in understanding what each component claims and what must be observed before believing it. Source, failed attempts, and historical checks belong to the same story.
+My interest goes beyond replacing a password. I want to understand what each component claims and what must be observed before believing it. Source, failed attempts, and historical checks belong to the same story.
 
 ## 1. Producing a signature was not enough
 
@@ -54,7 +54,7 @@ Bridge startup checks GetInfo before presenting the virtual key. Scripts also pr
 
 ## 6. Detecting, registering, and authenticating
 
-Mxxieri reports that applications now detect the key. Reviewed records additionally support detection through Linux/python-fido2. This is a concrete step: the system became more than a serial conversation requiring a special client.
+I now see applications detecting the key. Reviewed records additionally support detection through Linux/python-fido2. This is a concrete step: the system became more than a serial conversation requiring a special client.
 
 The next claim requires different evidence. Complete registration and authentication appear in core tests using a library server and simulator. For CTAP hardware, records document GetInfo, waiting for presence, and cancellation without creating a credential. No reviewed record closes the full browser → bridge → ESP32 → registration → subsequent-authentication cycle.
 
@@ -68,7 +68,9 @@ The project is therefore not presented as a FIDO2-certified key. [FIDO Alliance 
 
 Questions remain for a future stage: completing a hardware ceremony, checking persistence of new credentials after restart, and evaluating compatibility and storage protection. These are documented technical gaps, not performed tests or authorization to execute them during this delivery.
 
-Building PrimeKey made an initial question more precise. The board learned to respond through more layers; its documentation must preserve exactly how far each response reached.
+I did not end up with a certified key, but I did gain something I had not had before: a more precise understanding of the layers between a cryptographic signature and complete authentication. Building PrimeKey allowed me to turn a need into concrete learning. As with Maxieri Rifas and PrimeHook, what matters is not only what a system claims, but what I can verify.
+
+The board learned to respond through more layers; my documentation must preserve exactly how far each response reached.
 
 **More curiosity than resources. More questions than certainties.**
 
