@@ -89,7 +89,7 @@ My current priority is not to expand its feature set, but to improve the stabili
 
 Explore the experimental scenario, identities, observation instruments, correlation, HuntAnxiety and evidence in a single expandable map.
 
-[Mapa interactivo · Interactive map](https://mxxieri.github.io/mxxieri/) — GitHub Pages deployment pending activation. [HTML source](docs/index.html).
+[Mapa interactivo · Interactive map](https://mxxieri.github.io/mxxieri/) — Interactive GitHub Pages explorer. [HTML source](docs/index.html).
 
 *Private source code. Project undergoing consolidation.*
 
