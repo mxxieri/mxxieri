@@ -138,7 +138,13 @@ It was deployed to production and used commercially on a small scale. Its guidin
 
 ### RouterLaB
 
-Experimental infrastructure for networking, routing, traffic interception, and communications observability in environments I own or am authorized to test.
+**Changing the Point of Observation · Cambiar el punto de observación**
+
+Experimental network observability infrastructure built to study Android communications in my own laboratory without requiring root on the phone.
+
+The initial controlled experiment observed HTTP and HTTPS with Android's global proxy disabled. A later stage introduced a configurable hybrid architecture with explicit proxy and transparent fallback, independent of the USB cable during capture. Linux administrative privileges and application TLS trust policies remain relevant.
+
+**[Historia, arquitectura y evolución · Story, architecture and evolution](projects/routerlab/README.md)**
 
 <a id="esp32-fido2"></a>
 
