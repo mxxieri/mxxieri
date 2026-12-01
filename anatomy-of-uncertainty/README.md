@@ -27,6 +27,12 @@ El capítulo 1 está escrito en ambos idiomas. Los demás títulos son un índic
 | 8. Un sistema, varias perspectivas | ¿Qué aportan las identidades, las decisiones y los estados al estudio de un caso? | Propuesto |
 | 9. Lo que todavía no comprendemos | ¿Qué límites sobreviven a una observación íntegra y repetible? | Propuesto |
 
+## Galería documental / Documentary gallery
+
+[La evolución de los instrumentos / The evolution of the instruments](media/README.md): siete recortes auténticos, con descripciones ES/EN, desde las primeras vistas de tráfico hasta el panel conversacional. Incluye una nota documental sobre PrimeHook OS. Son imágenes históricas de interfaz; **no son evidencia del experimento OBS-01**.
+
+Seven authentic crops with ES/EN captions, from early traffic views to the conversational panel, plus a documentary note on PrimeHook OS. These historical interface images **do not document the OBS-01 experiment**.
+
 ## Cuaderno de observación
 
 [Una respuesta, varias perspectivas — OBS-01](observations/OBS-01.md) reúne campos reales seleccionados de un control rechazado en un laboratorio local. [Cómo leer los extractos](observations/README.md) explica su procedencia editorial y sus límites. El [diagrama conceptual](diagrams/perspectivas.md) acompaña el capítulo.

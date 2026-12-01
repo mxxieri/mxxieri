@@ -41,7 +41,7 @@ PrimeHook and HuntAnxiety grew out of that desire to find answers: to understand
 
 **[Leer el capítulo 01 · Español](anatomy-of-uncertainty/es/01-anatomia-de-la-incertidumbre.md)** · **[Read chapter 01 · English](anatomy-of-uncertainty/en/01-anatomy-of-uncertainty.md)**
 
-[Índice · Contents](anatomy-of-uncertainty/README.md) · [Observaciones · Observations](anatomy-of-uncertainty/observations/OBS-01.md) · [Diagrama · Diagram](anatomy-of-uncertainty/diagrams/perspectivas.md)
+[Índice · Contents](anatomy-of-uncertainty/README.md) · [Observaciones · Observations](anatomy-of-uncertainty/observations/OBS-01.md) · [Diagrama · Diagram](anatomy-of-uncertainty/diagrams/perspectivas.md) · [Galería · Gallery](anatomy-of-uncertainty/media/README.md)
 
 ---
 
@@ -78,6 +78,13 @@ It combines event correlation, native-layer observation, experimental matrices, 
 
 My current priority is not to expand its feature set, but to improve the stability, accuracy, and performance of its existing capabilities.
 
+<p>
+  <a href="anatomy-of-uncertainty/media/README.md#05-canales-de-captura--capture-channels"><img src="anatomy-of-uncertainty/media/images/05-capture-channels.png" width="640" alt="PrimeHook capture-channel controls on 29 November 2026; Linux stopped and J7 disconnected." /></a>
+</p>
+
+*ES · Panel de captura, 29 nov 2026: canales detenidos o desconectados en esta toma histórica.*  
+*EN · Capture panel, 29 Nov 2026: channels are stopped or disconnected in this historical view.*
+
 *Private source code. Project undergoing consolidation.*
 
 ### HuntAnxiety
@@ -85,6 +92,15 @@ My current priority is not to expand its feature set, but to improve the stabili
 **Experimental research engine integrated into PrimeHook.**
 
 It studies relationships between components, identities, events, decisions, and states. It combines perception, correlation, experience, and experimental validation to formulate and test hypotheses.
+
+<p>
+  <a href="anatomy-of-uncertainty/media/README.md#03-matrices-y-correlación--matrices-and-correlation"><img src="anatomy-of-uncertainty/media/images/03-experimental-map.png" width="640" alt="Historical HuntAnxiety exploration map, 20 November 2026; private experiment labels covered by black bars." /></a>
+</p>
+
+*ES · Mapa experimental, 20 nov 2026. Etiquetas privadas ocultas; estados y recuentos originales.*  
+*EN · Experimental map, 20 Nov 2026. Private labels redacted; original states and counts retained.*
+
+[Galería documental · Documentary gallery](anatomy-of-uncertainty/media/README.md) — evolución, conversación y límites de estas imágenes / evolution, conversation, and the limits of these images.
 
 *Its internal mechanisms remain private.*
 
@@ -95,6 +111,8 @@ It studies relationships between components, identities, events, decisions, and 
 I am developing a Debian-based environment that brings PrimeHook, its existing instruments, and its documented knowledge together with a local language model. Rather than asking the model to reproduce the work of existing components, I am exploring how it can interpret information, communicate, and coordinate within a human-directed workflow.
 
 Initial offline experiments on an Intel Core i3-2100 (2011), with 12 GB of RAM, a mechanical hard drive, and no dedicated GPU, have demonstrated conversation through the experimental PrimeHook panel using Gemma 4 E4B. Further work focuses on inference efficiency, context management, memory retrieval, and the quality of interpretation. Full operational capability and dedicated-hardware stability remain under evaluation.
+
+[Antecedentes visuales y desarrollo de PrimeHook OS · Visual background and PrimeHook OS development](anatomy-of-uncertainty/media/README.md#07-del-panel-conversacional-a-primehook-os--from-conversation-to-primehook-os).
 
 *Experimental prototype. Not a production-ready distribution.*
 
