@@ -54,103 +54,103 @@ const svgNS="http://www.w3.org/2000/svg";
 const LESSONS = {
   "research": {
     "es": {
-      "what": "La persona que formula preguntas y revisa la evidencia.",
-      "purpose": "Definir qué investigar, dentro de qué alcance y con qué autorización.",
-      "example": "Antes de estudiar un pedido ajeno, decide si el laboratorio y esa operación están autorizados.",
-      "contribution": "La pregunta, los criterios de comparación y la decisión final.",
-      "limit": "La aprobación humana no convierte una hipótesis en un hecho."
+      "what": "La persona que quiere entender qué está pasando.",
+      "purpose": "Decide qué pregunta quiere responder y qué puede estudiar.",
+      "example": "Imagina que una tienda muestra un pedido que no esperabas ver. Antes de sacar conclusiones, decides qué observar en tu laboratorio.",
+      "contribution": "Da sentido a la investigación y revisa los resultados.",
+      "limit": "Dar permiso para una prueba no significa que su resultado sea correcto."
     },
     "en": {
-      "what": "The person who asks questions and reviews evidence.",
-      "purpose": "Define the investigation, its scope, and the required authorization.",
-      "example": "Before studying another user’s order, establish whether the laboratory and operation are authorized.",
-      "contribution": "The question, comparison criteria, and final decision.",
-      "limit": "Human approval does not turn a hypothesis into a fact."
+      "what": "The person who wants to understand what is happening.",
+      "purpose": "Decides what question to answer and what can be studied.",
+      "example": "Imagine a store shows an order you did not expect to see. Before drawing conclusions, you decide what to observe in your lab.",
+      "contribution": "Gives the investigation direction and reviews the results.",
+      "limit": "Approving a test does not make its result correct."
     },
     "kind": "conceptual"
   },
   "panel": {
     "es": {
-      "what": "La interfaz de trabajo que reúne los componentes de PrimeHook.",
-      "purpose": "Presentar observaciones y coordinar operaciones sin cambiar de mapa de trabajo.",
-      "example": "El investigador consulta una celda y sus efectos; una operación nueva pasa por su política de autorización.",
-      "contribution": "Un lugar común para captura, correlación, evidencia y supervisión.",
-      "limit": "Ver un botón o un sensor en la interfaz no demuestra que esté activo."
+      "what": "El lugar desde el que trabajo con PrimeHook.",
+      "purpose": "Reúne las herramientas para que no tenga que cambiar de ventana constantemente.",
+      "example": "Puedo consultar una observación, revisar lo que ocurrió y decidir si autorizo otra prueba.",
+      "contribution": "Me permite seguir la investigación desde una misma interfaz.",
+      "limit": "Que una herramienta aparezca en pantalla no significa que esté funcionando en ese momento."
     },
     "en": {
-      "what": "The working interface that brings PrimeHook components together.",
-      "purpose": "Present observations and coordinate operations within one workspace.",
-      "example": "A researcher inspects a cell and its effects; a new operation follows its authorization policy.",
-      "contribution": "A shared place for capture, correlation, evidence, and supervision.",
-      "limit": "A visible button or sensor does not establish that it is active."
+      "what": "The place where I work with PrimeHook.",
+      "purpose": "Brings tools together so I do not have to keep switching windows.",
+      "example": "I can inspect an observation, review what happened and decide whether to approve another test.",
+      "contribution": "Lets me follow the investigation from one interface.",
+      "limit": "Seeing a tool on screen does not mean it is running."
     },
     "kind": "conceptual"
   },
   "lab": {
     "es": {
-      "what": "Una aplicación real preparada en un entorno local controlado.",
-      "purpose": "Comparar comportamientos con identidades y datos de prueba conocidos.",
-      "example": "Una tienda local ejecuta su software real con pedidos ficticios; los pagos no tienen que ser reales.",
-      "contribution": "Un punto de partida conocido para interpretar lo que cambia.",
-      "limit": "El comportamiento local no garantiza el mismo resultado en otra versión o configuración."
+      "what": "Una copia de trabajo de una aplicación real, dentro de mi propio entorno de pruebas.",
+      "purpose": "Me permite conocer y controlar las condiciones del escenario.",
+      "example": "Imagina instalar una tienda en tu computadora, crear clientes y pedidos de prueba. La tienda funciona de verdad, aunque no vendas nada.",
+      "contribution": "Puedo observar qué cambia sin afectar una tienda de otra persona.",
+      "limit": "Otra versión o configuración puede comportarse de manera distinta."
     },
     "en": {
-      "what": "A real application prepared in a controlled local environment.",
-      "purpose": "Compare behavior using known test identities and data.",
-      "example": "A local store runs real software with fictitious orders; payments need not be real.",
-      "contribution": "A known starting point for interpreting changes.",
-      "limit": "Local behavior does not guarantee the same outcome in another version or configuration."
+      "what": "A working copy of a real application inside my own test environment.",
+      "purpose": "Lets me know and control the conditions of the scenario.",
+      "example": "Imagine installing a store on your computer and creating test customers and orders. The store actually works even though you sell nothing.",
+      "contribution": "I can observe changes without affecting someone else's store.",
+      "limit": "Another version or configuration may behave differently."
     },
     "kind": "conceptual"
   },
   "app": {
     "es": {
-      "what": "El software observado y las piezas que participan en su funcionamiento.",
-      "purpose": "Identificar qué componente atiende una operación y cuál registra sus efectos.",
-      "example": "En una tienda, un plugin añade funciones sobre WordPress y WooCommerce; una comprobación puede pertenecer a otra pieza.",
-      "contribution": "El contexto funcional y la versión del sistema bajo estudio.",
-      "limit": "No toda decisión observada pertenece al plugin que se está investigando."
+      "what": "El programa y las piezas que lo ayudan a funcionar.",
+      "purpose": "Me ayuda a entender qué parte del programa participa en cada acción.",
+      "example": "WordPress puede ser la base de una tienda, WooCommerce gestionar sus productos y otro plugin añadir una función de reservas.",
+      "contribution": "Permite distinguir de qué parte del sistema hablamos.",
+      "limit": "Una decisión de WordPress no tiene por qué venir del plugin que estoy estudiando."
     },
     "en": {
-      "what": "The observed software and the components involved in its behavior.",
-      "purpose": "Identify which component handles an operation and which records its effects.",
-      "example": "In a store, a plugin extends WordPress and WooCommerce; a check may belong to another component.",
-      "contribution": "Functional context and the version under investigation.",
-      "limit": "Not every observed decision belongs to the plugin being studied."
+      "what": "The program and the pieces that help it work.",
+      "purpose": "Helps me understand which part of the program participates in an action.",
+      "example": "WordPress may be the foundation of a store, WooCommerce may manage its products, and another plugin may add bookings.",
+      "contribution": "Helps distinguish which part of the system we mean.",
+      "limit": "A WordPress decision does not necessarily come from the plugin I am studying."
     },
     "kind": "conceptual"
   },
   "roles": {
     "es": {
-      "what": "Una entidad es algo del escenario; una identidad es quien actúa sobre ello.",
-      "purpose": "Separar el objeto observado de la persona o sesión que realiza la operación.",
-      "example": "Un pedido es una entidad. El cliente A es su propietario; el cliente B es otra identidad.",
-      "contribution": "Las relaciones entre actores, objetos y propiedad.",
-      "limit": "Compartir un rol no implica compartir la propiedad de un objeto."
+      "what": "Una entidad es algo que podemos identificar: un usuario, un producto o un pedido. Una identidad representa a quien actúa.",
+      "purpose": "Permite distinguir quién hace algo, sobre qué y a quién pertenece.",
+      "example": "Ana compra una camiseta. Ana, la camiseta y el pedido son entidades. Ana actúa con su propia cuenta.",
+      "contribution": "Nos ayuda a entender cómo se relacionan las personas y los objetos dentro del programa.",
+      "limit": "Dos clientes pueden tener el mismo rol y ser dueños de pedidos distintos."
     },
     "en": {
-      "what": "An entity is something in the scenario; an identity is the actor interacting with it.",
-      "purpose": "Separate the observed object from the person or session performing an operation.",
-      "example": "An order is an entity. Customer A owns it; customer B is a different identity.",
-      "contribution": "Relationships between actors, objects, and ownership.",
-      "limit": "Sharing a role does not mean sharing ownership of an object."
+      "what": "An entity is something we can identify: a user, a product or an order. An identity represents who is acting.",
+      "purpose": "Lets us distinguish who does something, what they act on and who owns it.",
+      "example": "Ana buys a shirt. Ana, the shirt and the order are entities. Ana acts through her own account.",
+      "contribution": "Helps us understand how people and objects relate inside a program.",
+      "limit": "Two customers may share a role and own different orders."
     },
     "kind": "conceptual"
   },
   "anon": {
     "es": {
-      "what": "Una interacción sin una sesión autenticada.",
-      "purpose": "Comparar qué sucede cuando no se aporta una identidad de usuario registrada.",
-      "example": "OBS-01 documenta un control anónimo con HTTP 200 y success: false, sin cambios ni escrituras registrados.",
-      "contribution": "Una referencia para distinguir transporte, rechazo y efecto observado.",
-      "limit": "Ese control no prueba ausencia absoluta de efectos ni una vulnerabilidad."
+      "what": "Alguien que usa la aplicación sin iniciar sesión.",
+      "purpose": "Permite saber qué puede hacer un visitante sin una cuenta activa.",
+      "example": "En OBS-01, una prueba sin sesión recibió HTTP 200, pero la aplicación indicó que la operación había sido rechazada. No se registraron cambios ni escrituras.",
+      "contribution": "Sirve como referencia para comparar con una cuenta conectada.",
+      "limit": "No haber registrado cambios no demuestra que fuera imposible cualquier otro efecto."
     },
     "en": {
-      "what": "An interaction without an authenticated session.",
-      "purpose": "Compare what happens when no enrolled user identity is supplied.",
-      "example": "OBS-01 documents an anonymous control with HTTP 200 and success: false, with no recorded changes or writes.",
-      "contribution": "A reference for separating transport, rejection, and observed effects.",
-      "limit": "That control proves neither absolute absence of effects nor a vulnerability."
+      "what": "Someone using the application without signing in.",
+      "purpose": "Shows what a visitor can do without an active account.",
+      "example": "In OBS-01, a test without a session received HTTP 200, but the application indicated that the operation was rejected. No changes or writes were recorded.",
+      "contribution": "Provides a reference for comparison with a signed-in account.",
+      "limit": "No recorded changes does not rule out every other possible effect."
     },
     "kind": "documented",
     "source": {
@@ -160,86 +160,86 @@ const LESSONS = {
   },
   "users": {
     "es": {
-      "what": "Dos identidades separadas, aunque tengan el mismo tipo de cuenta.",
-      "purpose": "Comparar la relación de propiedad sin confundirla con el rol.",
-      "example": "A y B son clientes. El pedido pertenece a A; estudiar qué ve B permite contrastar el acceso al mismo objeto.",
-      "contribution": "Una comparación entre propietario y otra identidad.",
-      "limit": "Una diferencia de respuesta necesita interpretarse con el objeto, el contexto y los efectos."
+      "what": "Dos personas con cuentas distintas dentro de la misma aplicación.",
+      "purpose": "Permite entender la diferencia entre tener el mismo tipo de cuenta y ser dueño de algo.",
+      "example": "Ana y Luis son clientes de una tienda. Los dos pueden comprar, pero el pedido de Ana pertenece a Ana, no a Luis.",
+      "contribution": "Ayuda a distinguir los permisos generales de los que dependen de a quién pertenece un recurso.",
+      "limit": "Una respuesta distinta no basta para decir que existe un problema de seguridad."
     },
     "en": {
-      "what": "Two separate identities, even if they have the same account type.",
-      "purpose": "Compare ownership without confusing it with a role.",
-      "example": "A and B are customers. A owns the order; examining what B sees compares access to the same object.",
-      "contribution": "A comparison between the owner and another identity.",
-      "limit": "A response difference must be interpreted with the object, context, and effects."
+      "what": "Two people with different accounts in the same application.",
+      "purpose": "Helps distinguish having the same account type from owning something.",
+      "example": "Ana and Luis are store customers. Both can shop, but Ana's order belongs to Ana, not Luis.",
+      "contribution": "Helps separate general permissions from permissions based on ownership.",
+      "limit": "A different response alone is not enough to establish a security problem."
     },
     "kind": "conceptual"
   },
   "wp": {
     "es": {
-      "what": "Categorías de permisos de una aplicación; no son personas concretas.",
-      "purpose": "Comparar funciones esperadas sin atribuir automáticamente todos los permisos a una cuenta.",
-      "example": "Un laboratorio local documentado usa administradores, encargado de tienda, editor, autor, colaborador, suscriptor y clientes.",
-      "contribution": "Una dimensión adicional para ordenar las comparaciones de acceso.",
-      "limit": "El nombre del rol no acredita qué permisos se comprobaron realmente."
+      "what": "Un rol indica qué tipo de responsabilidades tiene una cuenta.",
+      "purpose": "Ayuda a entender por qué unas personas pueden hacer cosas que otras no pueden.",
+      "example": "En los laboratorios de WordPress se han utilizado administradores, encargados de tienda, editores, autores, colaboradores, suscriptores y clientes. Piensa en un editor que publica contenido y un cliente que compra.",
+      "contribution": "Permite comparar funciones y permisos de distintos tipos de cuenta.",
+      "limit": "El nombre del rol no nos dice por sí solo qué permiso comprobó el programa."
     },
     "en": {
-      "what": "Application permission categories, not individual people.",
-      "purpose": "Compare expected responsibilities without assuming every permission assigned to an account.",
-      "example": "A documented local laboratory uses administrators, a shop manager, editor, author, contributor, subscriber, and customers.",
-      "contribution": "Another dimension for organizing access comparisons.",
-      "limit": "A role name does not establish which permissions were actually checked."
+      "what": "A role describes the kind of responsibilities an account has.",
+      "purpose": "Helps explain why some people can do things others cannot.",
+      "example": "WordPress labs have used administrators, shop managers, editors, authors, contributors, subscribers and customers. Think of an editor publishing content and a customer shopping.",
+      "contribution": "Helps compare responsibilities and permissions across account types.",
+      "limit": "A role name alone does not tell us which permission the program checked."
     },
     "kind": "documented"
   },
   "state": {
     "es": {
-      "what": "La configuración y los datos con los que comienza y termina una operación.",
-      "purpose": "Saber si el escenario cambió y si la siguiente comparación parte de condiciones equivalentes.",
-      "example": "Dos lecturas del mismo pedido no son comparables si una empieza con otra sesión o con datos ya modificados.",
-      "contribution": "Las condiciones necesarias para interpretar y repetir una celda.",
-      "limit": "Un estado inicial desconocido puede hacer inconclusa la comparación."
+      "what": "Los datos y la situación en la que se encuentra el programa.",
+      "purpose": "Permite saber cómo estaba algo antes de una acción y cómo quedó después.",
+      "example": "Un pedido puede estar pendiente, pagado o cancelado. Esos son estados. También importa saber con qué cuenta se inició la prueba.",
+      "contribution": "Nos da un punto de partida para comparar resultados.",
+      "limit": "Si no sabemos cómo empezó el escenario, puede ser difícil explicar lo que cambió."
     },
     "en": {
-      "what": "The configuration and data at the beginning and end of an operation.",
-      "purpose": "Establish changes and whether the next comparison starts under equivalent conditions.",
-      "example": "Two reads of the same order are not comparable if one starts with another session or already modified data.",
-      "contribution": "Conditions needed to interpret and repeat a cell.",
-      "limit": "An unknown initial state can make the comparison inconclusive."
+      "what": "The data and current situation of the program.",
+      "purpose": "Lets us see how something was before an action and how it ended up.",
+      "example": "An order may be pending, paid or cancelled. Those are states. It also matters which account started the test.",
+      "contribution": "Gives us a starting point for comparing results.",
+      "limit": "If we do not know how the scenario started, changes may be hard to explain."
     },
     "kind": "conceptual"
   },
   "obs": {
     "es": {
-      "what": "Perspectivas complementarias de una interacción.",
-      "purpose": "Reunir lo externo y lo interno sin exigir que un instrumento lo vea todo.",
-      "example": "La red muestra una respuesta; el servidor puede registrar una comprobación; el estado permite contrastar un efecto.",
-      "contribution": "Observaciones distintas, con su cobertura y procedencia.",
-      "limit": "No se presupone que las cinco perspectivas se hayan capturado simultáneamente."
+      "what": "Varias maneras de mirar lo que ocurre en una aplicación.",
+      "purpose": "Permite reunir pistas que una sola herramienta podría no mostrar.",
+      "example": "La red muestra lo que responde una tienda; el servidor puede registrar una decisión y la base de datos mostrar cómo quedó un pedido.",
+      "contribution": "Cada perspectiva puede aportar una parte diferente de la historia.",
+      "limit": "No siempre están disponibles todas las perspectivas al mismo tiempo."
     },
     "en": {
-      "what": "Complementary perspectives on an interaction.",
-      "purpose": "Bring external and internal views together without expecting one instrument to see everything.",
-      "example": "The network shows a response; the server may record a check; state comparison examines an effect.",
-      "contribution": "Different observations with their coverage and provenance.",
-      "limit": "Simultaneous capture of all five perspectives is not assumed."
+      "what": "Several ways of looking at what happens in an application.",
+      "purpose": "Brings together clues that one tool alone might not show.",
+      "example": "The network shows what a store replies; the server may record a decision and the database may show the resulting order.",
+      "contribution": "Each perspective may contribute a different part of the story.",
+      "limit": "Not all perspectives are always available at the same time."
     },
     "kind": "conceptual"
   },
   "http": {
     "es": {
-      "what": "La perspectiva externa de las comunicaciones entre cliente y servidor.",
-      "purpose": "Examinar método, destino, cabeceras, estado HTTP y contenido visible cuando la captura lo permite.",
-      "example": "En OBS-01, HTTP 200 acompañó success: false. El transporte satisfactorio no significó que la operación de negocio se aceptara.",
-      "contribution": "Lo que se solicitó y lo que se recibió dentro de la captura disponible.",
-      "limit": "No muestra por sí sola las decisiones internas ni certifica un cambio persistente. HTTPS depende de la visibilidad disponible."
+      "what": "La conversación que mantiene una aplicación con un servidor.",
+      "purpose": "Permite leer qué se pidió y qué contestó el servidor, cuando la captura lo permite.",
+      "example": "En OBS-01 recibimos HTTP 200, pero el contenido decía success: false, es decir, que la operación fue rechazada.",
+      "contribution": "Nos permite entender lo que el programa comunica hacia fuera.",
+      "limit": "No nos dice necesariamente qué ocurrió por dentro ni qué quedó guardado. El cifrado también puede limitar lo que vemos."
     },
     "en": {
-      "what": "The external view of communications between client and server.",
-      "purpose": "Inspect method, destination, headers, HTTP status, and visible content when capture permits.",
-      "example": "In OBS-01, HTTP 200 accompanied success: false. Successful transport did not mean the business operation was accepted.",
-      "contribution": "What was requested and received within available capture coverage.",
-      "limit": "It does not itself show internal decisions or certify persistent changes. HTTPS depends on available visibility."
+      "what": "The conversation between an application and a server.",
+      "purpose": "Lets us read what was requested and what the server replied, when capture permits.",
+      "example": "In OBS-01 we received HTTP 200, but the content said success: false, meaning the operation was rejected.",
+      "contribution": "Helps us understand what the program communicates externally.",
+      "limit": "It does not necessarily tell us what happened inside or what was saved. Encryption can also limit visibility."
     },
     "kind": "documented",
     "visual": {
@@ -252,86 +252,86 @@ const LESSONS = {
   },
   "java": {
     "es": {
-      "what": "Observación de acontecimientos en puntos instrumentados del runtime Java.",
-      "purpose": "Relacionar una interacción visible con llamadas o eventos internos disponibles.",
-      "example": "Una aplicación realiza una llamada interna antes de enviar tráfico. Un punto Java autorizado podría registrar ese acontecimiento.",
-      "contribution": "Contexto del proceso y del punto observado que HTTP no expone directamente.",
-      "limit": "Solo ve los puntos instrumentados. La proximidad a una petición no demuestra que esa llamada la causó."
+      "what": "Una forma de observar partes del programa que funcionan con Java.",
+      "purpose": "Permite conocer algunos acontecimientos internos que no aparecen en la red.",
+      "example": "Imagina que pulsas un botón de una aplicación. Antes de enviar una petición, el programa podría llamar a otra función. Un punto observado de Java puede registrar esa llamada.",
+      "contribution": "Añade pistas sobre lo que sucede dentro de la aplicación.",
+      "limit": "Solo vemos los puntos preparados para observar. Que dos cosas ocurran cerca en el tiempo no prueba que una causó la otra."
     },
     "en": {
-      "what": "Observation of events at instrumented Java runtime points.",
-      "purpose": "Relate a visible interaction to available internal calls or events.",
-      "example": "An application makes an internal call before sending traffic. An authorized Java point could record that event.",
-      "contribution": "Process and observation-point context not directly exposed by HTTP.",
-      "limit": "Only instrumented points are visible. Proximity to a request does not establish that the call caused it."
+      "what": "A way to observe parts of a program that run in Java.",
+      "purpose": "Reveals some internal events that do not appear on the network.",
+      "example": "Imagine tapping an app button. Before sending a request, the program might call another function. An observed Java point may record that call.",
+      "contribution": "Adds clues about what happens inside the application.",
+      "limit": "We only see prepared observation points. Two events close in time do not prove one caused the other."
     },
     "kind": "conceptual"
   },
   "native": {
     "es": {
-      "what": "Una perspectiva del proceso y de sus representaciones nativas.",
-      "purpose": "Investigar acontecimientos internos que no aparecen en una respuesta HTTP.",
-      "example": "Parte del comportamiento ocurre en una biblioteca nativa; una observación válida podría complementar la captura de red.",
-      "contribution": "Contexto del proceso, del módulo y del acontecimiento observado.",
-      "limit": "La cobertura depende del instrumento y la plataforma. Las fuentes revisadas no acreditan un circuito nativo completo para todos los ensayos."
+      "what": "Una herramienta para mirar ciertas partes internas de un programa, más allá de lo que cuenta la red.",
+      "purpose": "Complementa la captura HTTP con observaciones de código nativo, como el escrito en C o C++.",
+      "example": "Imagina que una aplicación utiliza una biblioteca interna para procesar información. HTTP puede mostrar el mensaje final, mientras una sonda podría aportar una pista sobre lo que ocurrió en esa biblioteca.",
+      "contribution": "Ayuda a relacionar el comportamiento visible con acontecimientos internos disponibles.",
+      "limit": "No es una radiografía completa del programa: depende de qué partes puedan observarse y de la plataforma."
     },
     "en": {
-      "what": "A perspective on a process and its native representations.",
-      "purpose": "Study internal events absent from an HTTP response.",
-      "example": "Part of the behavior occurs inside a native library; a valid observation could complement network capture.",
-      "contribution": "Process, module, and observed-event context.",
-      "limit": "Coverage depends on the instrument and platform. Reviewed sources do not establish a complete native path for every trial."
+      "what": "A tool for looking at certain internal parts of a program beyond what the network tells us.",
+      "purpose": "Complements HTTP capture with observations of native code, such as C or C++.",
+      "example": "Imagine an app uses an internal library to process information. HTTP may show the final message, while a probe could provide a clue about what happened in that library.",
+      "contribution": "Helps relate visible behavior to available internal events.",
+      "limit": "It is not a complete X-ray of the program: it depends on observable parts and the platform."
     },
     "kind": "conceptual"
   },
   "modules": {
     "es": {
-      "what": "El proceso en ejecución y los módulos que forman parte de su contexto.",
-      "purpose": "Comprobar a qué ejecución pertenece una observación interna.",
-      "example": "Tras reiniciar una aplicación, una referencia del proceso anterior no debe tratarse como si perteneciera a la nueva sesión.",
-      "contribution": "Identidad de sesión y contexto para interpretar observaciones nativas.",
-      "limit": "Reconocer un módulo no equivale a observar todas sus funciones ni a conocer su efecto."
+      "what": "Un proceso es un programa en ejecución. Un módulo es una pieza de código que forma parte de esa ejecución.",
+      "purpose": "Ayuda a saber de dónde viene una observación interna.",
+      "example": "Al cerrar y volver a abrir una aplicación, comienza una nueva ejecución. Una referencia de la anterior no pertenece necesariamente a la nueva.",
+      "contribution": "Nos ayuda a situar cada observación en el lugar correcto.",
+      "limit": "Identificar una pieza del programa no significa conocer todo lo que hace."
     },
     "en": {
-      "what": "The running process and modules within its context.",
-      "purpose": "Establish which execution an internal observation belongs to.",
-      "example": "After an application restarts, a reference from its previous process must not be treated as belonging to the new session.",
-      "contribution": "Session identity and context for interpreting native observations.",
-      "limit": "Recognizing a module does not mean observing every function or knowing its effect."
+      "what": "A process is a running program. A module is a piece of code involved in that execution.",
+      "purpose": "Helps identify where an internal observation comes from.",
+      "example": "Closing and reopening an app starts a new execution. A reference from the previous one may not belong to the new one.",
+      "contribution": "Helps place each observation in the right context.",
+      "limit": "Identifying a piece of the program does not mean knowing everything it does."
     },
     "kind": "conceptual"
   },
   "symbols": {
     "es": {
-      "what": "Referencias que ayudan a ubicar e interpretar puntos internos concretos.",
-      "purpose": "Dar significado a una observación dentro del contexto correcto del proceso.",
-      "example": "Un nombre de función puede orientar la búsqueda; todavía hay que comprobar que el punto corresponde a esa versión y sesión.",
-      "contribution": "Una referencia específica para interpretar el acontecimiento observado.",
-      "limit": "Un nombre o punto disponible no prueba que se haya ejecutado ni que exista un fallo."
+      "what": "Referencias internas que ayudan a reconocer lugares concretos del código.",
+      "purpose": "Ayudan a identificar qué parte del programa estamos observando.",
+      "example": "Piensa en el nombre de una función como una etiqueta que nos orienta dentro del programa. Todavía hay que comprobar que corresponde a la ejecución y versión correctas.",
+      "contribution": "Permiten dar contexto a una observación interna.",
+      "limit": "Encontrar una referencia no demuestra que la función se ejecutó ni que tenga un fallo."
     },
     "en": {
-      "what": "References that help locate and interpret specific internal points.",
-      "purpose": "Give an observation meaning within the correct process context.",
-      "example": "A function name may guide investigation; the point still needs to match the version and session.",
-      "contribution": "A specific reference for interpreting the observed event.",
-      "limit": "An available name or point does not establish execution or a defect."
+      "what": "Internal references that help identify particular places in code.",
+      "purpose": "Help identify which part of the program we are observing.",
+      "example": "Think of a function name as a label that guides us through a program. We still need to check that it belongs to the right execution and version.",
+      "contribution": "Provide context for an internal observation.",
+      "limit": "Finding a reference does not prove the function ran or contains a defect."
     },
     "kind": "conceptual"
   },
   "server": {
     "es": {
-      "what": "Acontecimientos registrados dentro del servidor por un productor disponible.",
-      "purpose": "Contrastar una respuesta externa con decisiones o interacciones internas observadas.",
-      "example": "OBS-01 conserva un inicio de petición y una comprobación de permiso denegada, unidos por el mismo identificador original de petición.",
-      "contribution": "Contexto interno relacionado mediante una referencia explícita, no solo por tiempo.",
-      "limit": "La comprobación de arranque no demuestra por sí sola la causa del rechazo de negocio."
+      "what": "Registros de cosas que suceden dentro del servidor.",
+      "purpose": "Permiten mirar más allá de la respuesta que recibe el usuario.",
+      "example": "En OBS-01 quedaron registrados el inicio de una petición y una comprobación de permiso denegada. Ambos tenían el mismo identificador de petición.",
+      "contribution": "Nos da pistas sobre decisiones internas relacionadas con una comunicación.",
+      "limit": "Esos registros por sí solos no demuestran la causa exacta del rechazo."
     },
     "en": {
-      "what": "Events recorded inside the server by an available producer.",
-      "purpose": "Compare an external response with observed internal decisions or interactions.",
-      "example": "OBS-01 retains request-start and denied permission-check events sharing the original request identifier.",
-      "contribution": "Internal context linked by an explicit reference rather than time alone.",
-      "limit": "The startup check does not itself establish the cause of the business rejection."
+      "what": "Records of things happening inside the server.",
+      "purpose": "Let us look beyond the reply the user receives.",
+      "example": "OBS-01 recorded the start of a request and a denied permission check. Both had the same request identifier.",
+      "contribution": "Provides clues about internal decisions related to a communication.",
+      "limit": "Those records alone do not establish the exact cause of the rejection."
     },
     "kind": "documented",
     "source": {
@@ -341,18 +341,18 @@ const LESSONS = {
   },
   "persist": {
     "es": {
-      "what": "Datos que pueden compararse antes y después de una interacción.",
-      "purpose": "Distinguir lo que una respuesta dice de lo que quedó registrado.",
-      "example": "Si una operación responde HTTP 200, pero la nota guardada continúa como A, no se ha observado el cambio a B esperado.",
-      "contribution": "La diferencia observable entre los estados disponibles.",
-      "limit": "Ausencia de cambios registrados no prueba ausencia absoluta de efectos; una escritura también puede ser auxiliar."
+      "what": "Información que queda guardada en el programa, por ejemplo en una base de datos.",
+      "purpose": "Permite comprobar si una acción produjo el cambio que esperábamos.",
+      "example": "Imagina que intentas cambiar una nota de A a B. Aunque recibas HTTP 200, si después la nota sigue siendo A, no has observado el cambio esperado.",
+      "contribution": "Muestra la diferencia entre lo que se dice y lo que quedó registrado.",
+      "limit": "No encontrar ese cambio no descarta otros efectos que no hayamos observado."
     },
     "en": {
-      "what": "Data that can be compared before and after an interaction.",
-      "purpose": "Distinguish what a response says from what was recorded.",
-      "example": "If an operation returns HTTP 200 but the stored note remains A, the expected change to B has not been observed.",
-      "contribution": "The observable difference between available states.",
-      "limit": "No recorded changes do not prove absolute absence of effects; a write may also be auxiliary."
+      "what": "Information that remains saved in a program, for example in a database.",
+      "purpose": "Lets us check whether an action produced the expected change.",
+      "example": "Imagine trying to change a note from A to B. Even if you receive HTTP 200, if the note remains A afterward, you have not observed the expected change.",
+      "contribution": "Shows the difference between what is said and what was recorded.",
+      "limit": "Not finding that change does not rule out other effects we did not observe."
     },
     "kind": "conceptual",
     "visual": {
@@ -361,86 +361,86 @@ const LESSONS = {
   },
   "corr": {
     "es": {
-      "what": "La relación entre observaciones compatibles y su contexto.",
-      "purpose": "Identificar qué registros pueden examinarse juntos y con qué incertidumbre.",
-      "example": "Dos acontecimientos comparten un identificador de petición y ámbito; eso los relaciona sin demostrar que uno causó al otro.",
-      "contribution": "Vínculos explícitos, cobertura y candidatos temporales cuando corresponde.",
-      "limit": "La cercanía temporal no prueba causalidad ni independencia entre fuentes."
+      "what": "Relacionar distintas pistas que podrían pertenecer al mismo acontecimiento.",
+      "purpose": "Ayuda a entender una interacción sin mirar cada registro por separado.",
+      "example": "Si una petición y un registro del servidor llevan el mismo identificador, podemos estudiarlos juntos. Es parecido a reunir documentos que llevan el mismo número de pedido.",
+      "contribution": "Une lo que sabemos desde diferentes puntos de observación.",
+      "limit": "Que dos acontecimientos estén relacionados no significa que uno haya causado al otro."
     },
     "en": {
-      "what": "The relationship between compatible observations and their context.",
-      "purpose": "Identify records that may be examined together and with what uncertainty.",
-      "example": "Two events share a request identifier and scope; this relates them without establishing that one caused the other.",
-      "contribution": "Explicit links, coverage, and temporal candidates where applicable.",
-      "limit": "Time proximity proves neither causality nor source independence."
+      "what": "Connecting different clues that may belong to the same event.",
+      "purpose": "Helps understand an interaction without viewing each record in isolation.",
+      "example": "If a request and a server record carry the same identifier, we can study them together. It is like gathering documents with the same order number.",
+      "contribution": "Connects what we know from different observation points.",
+      "limit": "Related events do not necessarily mean one caused the other."
     },
     "kind": "conceptual"
   },
   "coverage": {
     "es": {
-      "what": "El origen de cada observación y lo que su instrumento pudo ver.",
-      "purpose": "Distinguir ausencia de un efecto de ausencia de captura.",
-      "example": "Si el laboratorio no atraviesa el proxy, puede haber eventos del servidor sin un flujo de red asociado.",
-      "contribution": "Una explicación de qué fuentes existen y cuáles faltan.",
-      "limit": "No capturar un acontecimiento no demuestra que no haya ocurrido."
+      "what": "La procedencia es de dónde viene una pista. La cobertura es hasta dónde alcanza nuestra observación.",
+      "purpose": "Ayuda a reconocer qué vimos y qué no pudimos ver.",
+      "example": "Si una comunicación no pasa por nuestro proxy, el servidor podría registrar algo que no aparece en la captura de red.",
+      "contribution": "Permite explicar por qué faltan algunas piezas de la historia.",
+      "limit": "No haber visto algo no significa que no haya ocurrido."
     },
     "en": {
-      "what": "The origin of each observation and what its instrument could see.",
-      "purpose": "Distinguish an absent effect from missing capture.",
-      "example": "If the laboratory does not pass through the proxy, server events may exist without an associated network flow.",
-      "contribution": "An explanation of available and missing sources.",
-      "limit": "Failure to capture an event does not establish that it never occurred."
+      "what": "Provenance means where a clue comes from. Coverage means how far our observation reaches.",
+      "purpose": "Helps recognize what we saw and what we could not see.",
+      "example": "If a communication does not pass through our proxy, the server may record something missing from the network capture.",
+      "contribution": "Helps explain why some pieces of the story are missing.",
+      "limit": "Not seeing something does not mean it did not happen."
     },
     "kind": "conceptual"
   },
   "uncertainty": {
     "es": {
-      "what": "Lo que todavía no puede ordenarse o relacionarse con suficiente respaldo.",
-      "purpose": "Conservar ambigüedad y contradicciones en vez de elegir una explicación conveniente.",
-      "example": "Una observación nativa coincide con dos peticiones posibles; ambas siguen siendo candidatas si no hay una relación que las distinga.",
-      "contribution": "Los vínculos posibles y los datos que faltan para separarlos.",
-      "limit": "Relojes incompatibles o sin incertidumbre suficiente pueden impedir establecer el orden."
+      "what": "Lo que todavía no podemos explicar con suficiente información.",
+      "purpose": "Evita que tengamos que elegir una respuesta solamente porque parece probable.",
+      "example": "Si una observación interna coincide con dos peticiones, pero no sabemos a cuál pertenece, conservamos las dos posibilidades.",
+      "contribution": "Nos recuerda qué preguntas siguen abiertas.",
+      "limit": "Si los tiempos de los registros no son comparables, tampoco podemos asegurar su orden."
     },
     "en": {
-      "what": "What cannot yet be ordered or related with sufficient support.",
-      "purpose": "Retain ambiguity and contradictions instead of choosing a convenient explanation.",
-      "example": "A native observation matches two possible requests; both remain candidates without a distinguishing relationship.",
-      "contribution": "Possible links and the missing information needed to distinguish them.",
-      "limit": "Incompatible clocks or inadequate uncertainty information may prevent establishing order."
+      "what": "What we cannot yet explain with enough information.",
+      "purpose": "Keeps us from choosing an answer just because it seems likely.",
+      "example": "If an internal observation matches two requests but we do not know which it belongs to, we keep both possibilities.",
+      "contribution": "Reminds us which questions remain open.",
+      "limit": "If record timestamps cannot be compared, we cannot establish their order either."
     },
     "kind": "conceptual"
   },
   "hunt": {
     "es": {
-      "what": "El motor experimental que organiza y controla comparaciones.",
-      "purpose": "Contrastar una hipótesis mediante matrices, controles y políticas.",
-      "example": "La misma operación se estudia con el propietario, otra identidad y un control; se comparan respuestas y efectos.",
-      "contribution": "Celdas, evidencia y decisiones con condiciones de ejecución explícitas.",
-      "limit": "Organizar un experimento no garantiza encontrar una vulnerabilidad."
+      "what": "El motor que ayuda a organizar y contrastar las preguntas de una investigación.",
+      "purpose": "Permite comparar comportamientos en condiciones conocidas.",
+      "example": "Imagina estudiar una función de una tienda y ordenar lo que observa cada cuenta, junto con el estado del pedido.",
+      "contribution": "Ayuda a separar una sospecha de un resultado respaldado por observaciones.",
+      "limit": "No garantiza encontrar un problema de seguridad."
     },
     "en": {
-      "what": "The experimental engine that organizes and controls comparisons.",
-      "purpose": "Examine a hypothesis using matrices, controls, and policy.",
-      "example": "The same operation is examined with the owner, another identity, and a control; responses and effects are compared.",
-      "contribution": "Cells, evidence, and decisions with explicit execution conditions.",
-      "limit": "Organizing an experiment does not guarantee finding a vulnerability."
+      "what": "The engine that helps organize and examine research questions.",
+      "purpose": "Lets us compare behavior under known conditions.",
+      "example": "Imagine studying a store function and organizing what each account observes alongside the order's state.",
+      "contribution": "Helps separate a suspicion from a result supported by observations.",
+      "limit": "It does not guarantee finding a security issue."
     },
     "kind": "conceptual"
   },
   "hyp": {
     "es": {
-      "what": "Una pregunta comprobable y una organización de casos para contrastarla.",
-      "purpose": "Variar identidad, operación o estado sin perder las condiciones de cada comparación.",
-      "example": "Una matriz compara el mismo pedido: A como propietario y B como otro cliente. Cada combinación es una celda.",
-      "contribution": "Resultados ordenados por caso, con su contexto y efecto observado.",
-      "limit": "Una celda aceptada o diferente no es automáticamente un hallazgo."
+      "what": "Una hipótesis es una posible explicación. Una matriz es una tabla que organiza las comparaciones.",
+      "purpose": "Ayuda a ordenar quién participa, qué acción se estudia y en qué situación.",
+      "example": "En una tabla podemos separar la cuenta de Ana y la de Luis, y registrar su relación con un pedido. Cada combinación estudiada ocupa una celda.",
+      "contribution": "Nos permite recordar qué se comparó y qué se observó.",
+      "limit": "Una diferencia en una celda no demuestra por sí sola un fallo."
     },
     "en": {
-      "what": "A testable question and an arrangement of cases for examining it.",
-      "purpose": "Vary identity, operation, or state while retaining comparison conditions.",
-      "example": "A matrix compares the same order with A as owner and B as another customer. Each combination is a cell.",
-      "contribution": "Results organized by case, context, and observed effect.",
-      "limit": "An accepted or different cell is not automatically a finding."
+      "what": "A hypothesis is a possible explanation. A matrix is a table that organizes comparisons.",
+      "purpose": "Helps organize who is involved, which action is studied and under what conditions.",
+      "example": "A table can separate Ana's account and Luis's account and record their relationship to an order. Each studied combination occupies a cell.",
+      "contribution": "Lets us remember what was compared and what was observed.",
+      "limit": "A difference in one cell does not establish a defect by itself."
     },
     "kind": "conceptual",
     "visual": {
@@ -449,86 +449,86 @@ const LESSONS = {
   },
   "approval": {
     "es": {
-      "what": "La comprobación de políticas y la decisión humana cuando corresponde.",
-      "purpose": "Evitar que un plan o un modelo se atribuya permiso para ejecutar operaciones.",
-      "example": "Una operación sujeta a aprobación espera la decisión humana; si se rechaza, no debe ejecutarse.",
-      "contribution": "Una decisión de ejecución separada de la interpretación técnica.",
-      "limit": "Aprobar no prueba seguridad ni validez de la hipótesis. Este mapa no solicita ni ejecuta operaciones."
+      "what": "El momento en que una persona decide si una operación puede realizarse.",
+      "purpose": "Mantiene el control de las acciones que requieren autorización en manos del investigador.",
+      "example": "Si una prueba necesita aprobación y el investigador la rechaza, el motor no debe ejecutarla.",
+      "contribution": "Separa el permiso para actuar de la interpretación de lo que ocurrió.",
+      "limit": "Aprobar una prueba no demuestra que su hipótesis sea cierta. Esta página no ejecuta pruebas."
     },
     "en": {
-      "what": "Policy checks and a human decision when required.",
-      "purpose": "Prevent a plan or model from granting itself permission to execute operations.",
-      "example": "An operation requiring approval waits for a human decision; rejection means it must not execute.",
-      "contribution": "An execution decision separate from technical interpretation.",
-      "limit": "Approval proves neither security nor hypothesis validity. This map requests and executes no operations."
+      "what": "The point where a person decides whether an operation may proceed.",
+      "purpose": "Keeps control of actions requiring approval with the researcher.",
+      "example": "If a test requires approval and the researcher rejects it, the engine must not execute it.",
+      "contribution": "Separates permission to act from interpretation of what happened.",
+      "limit": "Approving a test does not establish its hypothesis. This page runs no tests."
     },
     "kind": "conceptual"
   },
   "control": {
     "es": {
-      "what": "Una comparación de referencia y la repetición bajo condiciones conocidas.",
-      "purpose": "Distinguir el comportamiento investigado de un efecto normal o de un escenario inválido.",
-      "example": "Se compara una operación permitida al propietario con otra identidad sobre el mismo objeto; si el control falla, la conclusión queda pendiente.",
-      "contribution": "Una base para interpretar diferencias y comprobar si se repiten.",
-      "limit": "Un control inválido no respalda una conclusión positiva ni negativa."
+      "what": "Un control es una referencia para comparar. Reproducir significa volver a observar algo bajo condiciones conocidas.",
+      "purpose": "Ayuda a distinguir un resultado esperado de algo que todavía necesita explicación.",
+      "example": "Si una función que debería funcionar normalmente falla en la prueba de referencia, no sabemos si las demás diferencias se deben al escenario o a otra causa.",
+      "contribution": "Permite revisar si una observación se sostiene al repetirla.",
+      "limit": "Un control que no funciona no respalda una conclusión."
     },
     "en": {
-      "what": "A reference comparison and repetition under known conditions.",
-      "purpose": "Distinguish investigated behavior from normal effects or an invalid scenario.",
-      "example": "Compare an operation permitted to the owner with another identity on the same object; a failed control leaves the conclusion pending.",
-      "contribution": "A basis for interpreting differences and checking whether they recur.",
-      "limit": "An invalid control supports neither a positive nor a negative conclusion."
+      "what": "A control is a reference for comparison. Reproduction means observing something again under known conditions.",
+      "purpose": "Helps distinguish an expected result from something still needing explanation.",
+      "example": "If a function that should work normally fails in the reference test, we cannot tell whether other differences come from the scenario or another cause.",
+      "contribution": "Helps check whether an observation holds up when repeated.",
+      "limit": "A failed control does not support a conclusion."
     },
     "kind": "conceptual"
   },
   "decision": {
     "es": {
-      "what": "La interpretación del resultado dentro de la evidencia disponible.",
-      "purpose": "Distinguir hipótesis respaldadas, refutadas e inconclusas.",
-      "example": "Si la respuesta indica rechazo, pero aparece un cambio de estado, se conserva la contradicción y se requiere recontrol.",
-      "contribution": "Una conclusión acotada o una razón explícita para no concluir.",
-      "limit": "Una clase automática no demuestra impacto, autorización indebida ni una vulnerabilidad."
+      "what": "La conclusión que podemos sostener con lo que hemos observado.",
+      "purpose": "Permite decidir si una idea tiene respaldo, fue refutada o sigue sin respuesta.",
+      "example": "Si el programa dice que rechazó una acción, pero vemos un cambio guardado, tenemos una contradicción que necesita aclararse.",
+      "contribution": "Conserva tanto las respuestas como las dudas.",
+      "limit": "Una clasificación automática no basta para demostrar una vulnerabilidad."
     },
     "en": {
-      "what": "Interpretation of an outcome within available evidence.",
-      "purpose": "Distinguish supported, refuted, and inconclusive hypotheses.",
-      "example": "If the response indicates rejection but a state change appears, preserve the contradiction and require another control.",
-      "contribution": "A bounded conclusion or an explicit reason not to conclude.",
-      "limit": "An automatic classification does not establish impact, improper authorization, or a vulnerability."
+      "what": "The conclusion we can support with what we observed.",
+      "purpose": "Lets us decide whether an idea is supported, refuted or still unanswered.",
+      "example": "If a program says it rejected an action but we see a saved change, we have a contradiction that needs clarification.",
+      "contribution": "Preserves answers as well as doubts.",
+      "limit": "An automatic classification is not enough to establish a vulnerability."
     },
     "kind": "conceptual"
   },
   "out": {
     "es": {
-      "what": "La conservación de resultados y su contexto para revisarlos después.",
-      "purpose": "Mantener separados los registros, la interpretación y el conocimiento reutilizable.",
-      "example": "Se conserva un control rechazado junto con sus condiciones; el informe explica su alcance sin presentarlo como un fallo.",
-      "contribution": "Una base documental para revisar, comunicar y aprender.",
-      "limit": "Conservar un registro no valida automáticamente su interpretación."
+      "what": "Lo que guardamos de una investigación para poder entenderla después.",
+      "purpose": "Permite conservar las pistas, las conclusiones y las lecciones por separado.",
+      "example": "Si una prueba fue rechazada y no vimos cambios, podemos guardar ese resultado sin llamarlo un fallo.",
+      "contribution": "Ayuda a explicar el trabajo a otra persona y a aprender de él.",
+      "limit": "Guardar algo no significa que nuestra explicación sea correcta."
     },
     "en": {
-      "what": "Preservation of results and context for later review.",
-      "purpose": "Keep records, interpretation, and reusable knowledge distinct.",
-      "example": "A rejected control is retained with its conditions; a report explains its scope without presenting it as a defect.",
-      "contribution": "A documentary basis for review, communication, and learning.",
-      "limit": "Preserving a record does not automatically validate its interpretation."
+      "what": "What we keep from an investigation so we can understand it later.",
+      "purpose": "Preserves clues, conclusions and lessons separately.",
+      "example": "If a test was rejected and we saw no changes, we can keep that result without calling it a defect.",
+      "contribution": "Helps explain the work to someone else and learn from it.",
+      "limit": "Saving something does not make our explanation correct."
     },
     "kind": "conceptual"
   },
   "sealed": {
     "es": {
-      "what": "Celdas y archivos conservados con referencias de integridad y procedencia.",
-      "purpose": "Comprobar los registros frente a las referencias guardadas del ensayo.",
-      "example": "En la edición de OBS-01 se recalcularon hashes y cadena de eventos originales; coincidieron con su manifiesto.",
-      "contribution": "Trazabilidad de lo conservado respecto a una referencia local.",
-      "limit": "La integridad no certifica verdad, completitud o independencia del sensor."
+      "what": "Registros conservados con una referencia que permite comprobar si cambiaron.",
+      "purpose": "Ayuda a revisar si la evidencia sigue siendo la misma que se guardó.",
+      "example": "Al documentar OBS-01 se volvieron a calcular los hashes, una especie de huella digital de los datos, y se comprobó que coincidían con las referencias originales.",
+      "contribution": "Permite revisar la integridad de los archivos conservados.",
+      "limit": "Que una huella coincida no garantiza que los datos cuenten toda la verdad."
     },
     "en": {
-      "what": "Cells and files retained with integrity and provenance references.",
-      "purpose": "Check records against the trial’s stored references.",
-      "example": "During OBS-01 preparation, original hashes and the event chain were recalculated and matched the manifest.",
-      "contribution": "Traceability of preserved material against a local reference.",
-      "limit": "Integrity does not certify sensor truth, completeness, or independence."
+      "what": "Records kept with a reference that allows us to check whether they changed.",
+      "purpose": "Helps verify whether the evidence remains the same as when it was saved.",
+      "example": "While documenting OBS-01, hashes, a kind of digital fingerprint of data, were recalculated and matched the original references.",
+      "contribution": "Lets us check the integrity of preserved files.",
+      "limit": "A matching fingerprint does not guarantee the data tells the whole truth."
     },
     "kind": "documented",
     "source": {
@@ -538,35 +538,35 @@ const LESSONS = {
   },
   "memory": {
     "es": {
-      "what": "Experiencias conservadas con resultados, condiciones y referencias.",
-      "purpose": "Recuperar qué se observó y qué controles importaban en una investigación anterior.",
-      "example": "Un rechazo sin efecto observado puede conservarse. Después ayuda a diseñar un control, no a asegurar el resultado de otra aplicación.",
-      "contribution": "Resultados positivos, negativos e inconclusos, con contexto reutilizable.",
-      "limit": "Una síntesis aportada nace como hipótesis. Recuperar una experiencia no la convierte en un hecho universal."
+      "what": "Una colección de experiencias de investigaciones anteriores.",
+      "purpose": "Permite recordar lo que aprendimos, incluso cuando una idea resultó equivocada.",
+      "example": "Si antes aprendimos que HTTP 200 no significa que una acción se completó, podemos tenerlo presente al estudiar otra aplicación.",
+      "contribution": "Evita empezar siempre desde cero y ayuda a plantear nuevas preguntas.",
+      "limit": "Lo aprendido en un programa no tiene por qué cumplirse en todos los demás."
     },
     "en": {
-      "what": "Preserved experiences with outcomes, conditions, and references.",
-      "purpose": "Retrieve previous observations and the controls that mattered.",
-      "example": "A rejection without observed effect can be retained too. Later it can guide a control, not guarantee another application’s outcome.",
-      "contribution": "Positive, negative, and inconclusive results with reusable context.",
-      "limit": "Submitted synthesis starts as a hypothesis. Retrieving an experience does not make it a universal fact."
+      "what": "A collection of experiences from earlier investigations.",
+      "purpose": "Lets us remember what we learned, even when an idea turned out to be wrong.",
+      "example": "If we previously learned that HTTP 200 does not mean an action was completed, we can keep that in mind when studying another application.",
+      "contribution": "Avoids always starting from scratch and helps raise new questions.",
+      "limit": "What we learned in one program need not apply to every other one."
     },
     "kind": "conceptual"
   },
   "report": {
     "es": {
-      "what": "La comunicación revisada de una observación y de sus límites.",
-      "purpose": "Permitir que otra persona distinga lo observado de lo inferido y de lo pendiente.",
-      "example": "OBS-01 presenta HTTP 200, rechazo y ausencia de cambios registrados; también explica lo que esos campos no demuestran.",
-      "contribution": "Una explicación verificable de la evidencia seleccionada y su alcance.",
-      "limit": "Un informe claro no sustituye los registros ni convierte un control en un hallazgo."
+      "what": "La explicación de lo que descubrimos y de cómo llegamos a entenderlo.",
+      "purpose": "Permite que otra persona revise qué vimos y qué sigue sin respuesta.",
+      "example": "OBS-01 explica una respuesta HTTP 200, un rechazo y la ausencia de cambios registrados. También explica lo que eso no demuestra.",
+      "contribution": "Hace que el resultado pueda comprenderse y revisarse.",
+      "limit": "Un informe claro no sustituye las pruebas que lo respaldan."
     },
     "en": {
-      "what": "Reviewed communication of an observation and its limits.",
-      "purpose": "Help another person distinguish observations, inferences, and unresolved questions.",
-      "example": "OBS-01 presents HTTP 200, rejection, and no recorded changes, while explaining what those fields do not establish.",
-      "contribution": "A checkable account of selected evidence and its scope.",
-      "limit": "A clear report does not replace records or turn a control into a finding."
+      "what": "An explanation of what we discovered and how we came to understand it.",
+      "purpose": "Lets another person review what we saw and what remains unanswered.",
+      "example": "OBS-01 explains an HTTP 200 reply, a rejection and no recorded changes. It also explains what that does not establish.",
+      "contribution": "Makes the result understandable and reviewable.",
+      "limit": "A clear report does not replace the evidence supporting it."
     },
     "kind": "documented",
     "source": {
@@ -576,18 +576,18 @@ const LESSONS = {
   },
   "interaction": {
     "es": {
-      "what": "La acción de una identidad sobre una entidad del escenario.",
-      "purpose": "Crear una comparación con un actor, objeto y condiciones definidos.",
-      "example": "El cliente B consulta el pedido de A dentro del laboratorio autorizado. Se observa la respuesta y cualquier efecto registrado.",
-      "contribution": "La operación concreta que conecta el escenario con sus observaciones.",
-      "limit": "La escena es conceptual: esta página no envía peticiones ni ejecuta una investigación."
+      "what": "Una acción de alguien sobre algo que existe en el programa.",
+      "purpose": "Nos da un acontecimiento concreto para observar.",
+      "example": "Un cliente consulta un pedido en una tienda de laboratorio. Podemos observar la respuesta y lo que quedó registrado.",
+      "contribution": "Conecta a la persona, el objeto y lo que ocurrió.",
+      "limit": "Es un ejemplo educativo: este mapa no realiza ninguna acción sobre una aplicación."
     },
     "en": {
-      "what": "An identity’s action on an entity in the scenario.",
-      "purpose": "Create a comparison with a defined actor, object, and conditions.",
-      "example": "Customer B requests A’s order inside the authorized laboratory. The response and any recorded effects are examined.",
-      "contribution": "The operation connecting the scenario to its observations.",
-      "limit": "This is a conceptual scene: the page sends no requests and runs no investigation."
+      "what": "An action by someone on something that exists in a program.",
+      "purpose": "Gives us a specific event to observe.",
+      "example": "A customer views an order in a laboratory store. We can observe the reply and what was recorded.",
+      "contribution": "Connects the person, the object and what happened.",
+      "limit": "This is an educational example: the map performs no actions on applications."
     },
     "kind": "conceptual"
   }
