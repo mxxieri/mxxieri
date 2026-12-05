@@ -9,7 +9,7 @@ Ecuador · Independent research · Self-taught development
 
  > **More questions than certainties.**
 
-## Anatomía de la incertidumbre · Anatomy of Uncertainty
+## Anatomy of Uncertainty
 
 **¿Alguna vez te has puesto a pensar si lo que una persona te dice es realmente cierto?**
 
