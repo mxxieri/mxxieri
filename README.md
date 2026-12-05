@@ -7,8 +7,7 @@
 **Independent Offensive Security Researcher & Self-taught, AI-assisted Developer**  
 Ecuador · Independent research · Self-taught development
 
-> **More curiosity than resources.**  
-> **More questions than certainties.**
+ > **More questions than certainties.**
 
 ## Anatomía de la incertidumbre · Anatomy of Uncertainty
 
