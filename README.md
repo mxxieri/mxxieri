@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/identity/contemplative-skeleton-transparent.png" width="220" alt="A contemplative skeleton holding a red heart, with a transparent background." />
+  <img src="assets/identity/mxxieri-anatomy-of-uncertainty.webp" width="100%" alt="MXXIERI — Independent Security Researcher &amp; Tool Developer. A researcher with curly hair connects observations, evidence and unanswered questions across Burp Suite, PrimeHook and HuntAnxiety." />
 </p>
 
 # Mxxieri
